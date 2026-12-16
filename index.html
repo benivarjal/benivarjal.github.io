@@ -390,7 +390,9 @@
   .filters button{border:2px solid var(--ink);color:var(--ink);font-family:var(--mono);font-size:.76rem;letter-spacing:.1em;text-transform:uppercase;padding:9px 20px}
   .filters button:hover{background:var(--card);color:var(--ink)}
   .filters button.on{background:var(--ink);color:var(--paper);border-color:var(--ink)}
-  .proj{background:var(--card);border:2px solid var(--ink);border-radius:22px;transition:.15s}
+  .proj{background:var(--card);border:2px solid var(--ink);border-radius:22px;transition:.15s;display:flex;flex-direction:column;justify-content:flex-start;align-items:stretch}
+  .proj .thumb{flex:none;width:100%}
+  .proj .info{flex:1}
   .proj:hover{border-color:var(--ink);transform:translate(-4px,-4px);box-shadow:8px 8px 0 var(--ink)}
   .proj .thumb{border-bottom:2px solid var(--ink)}
   .proj .cat{font-family:var(--mono);font-size:.7rem;letter-spacing:.12em;color:var(--violet);font-weight:500}
