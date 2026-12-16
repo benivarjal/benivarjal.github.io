@@ -7,7 +7,7 @@
 <meta name="description" content="Portfólio de Beni Varjal, profissional de marketing em Recife: copy, e-mail marketing, social media e design. Líder de conteúdo e formado em Design Gráfico.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=DM+Mono:wght@400;500&family=Space+Grotesk:wght@400;500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
   :root{
     --bg:#10151C;
@@ -291,6 +291,159 @@
     section{padding:70px 0}
     .modal .gal{grid-template-columns:1fr}
   }
+
+  /* =========================================================
+     TEMA EDITORIAL (papel claro, tipografia condensada, laranja + cobalto)
+     Para trocar as cores do site, mude as variáveis abaixo.
+     ========================================================= */
+  :root{
+    --paper:#F3F2EE; --card:#FBFAF7; --ink:#0D0D0D;
+    --pink:#FF4FA3; --lime:#C8F03C; --violet:#7B3CFF;
+    --bg:var(--paper); --panel:var(--card); --line:var(--ink); --text:var(--ink);
+    --mute:#4A453F; --accent:var(--pink); --purple:var(--violet);
+    --display:'Anton','Oswald','Arial Narrow',Impact,sans-serif;
+    --mono:'DM Mono',ui-monospace,Menlo,Consolas,monospace;
+  }
+  /* Janela dos projetos continua escura, para o case ler bem */
+  .modal{
+    --bg:#0A0E13; --panel:#18202A; --line:#2A3440; --text:#F1F1EA; --mute:#A3ABB5;
+    --accent:#C8F03C; --purple:#B79BFF;
+    --display:'Space Grotesk',system-ui,-apple-system,'Segoe UI','Helvetica Neue',Arial,sans-serif;
+    color:var(--text);
+  }
+  .modal h2{font-family:var(--display);text-transform:none;font-weight:700;letter-spacing:-.02em;line-height:1.08;font-size:clamp(1.9rem,4vw,2.8rem);margin-bottom:12px;max-width:none}
+  .modal .meta{font-family:var(--display)}
+
+  html{font-synthesis:none}
+  body{
+    background-color:var(--paper);
+    background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='180' height='180'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.8' numOctaves='2' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 .08 0'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>");
+    color:var(--ink);
+  }
+  h1,h2{font-family:var(--display);font-weight:400;text-transform:uppercase;letter-spacing:.005em;line-height:.96}
+  h3{font-family:'Space Grotesk',system-ui,sans-serif;font-weight:700;letter-spacing:-.015em}
+  h2{font-size:clamp(2.6rem,6.4vw,5.2rem);max-width:980px;margin-bottom:46px}
+  .label{font-family:var(--mono);font-weight:500;font-size:.78rem;letter-spacing:.16em;color:var(--ink);margin-bottom:18px}
+  .label::before{content:"( "} .label::after{content:" )"}
+  section{padding:96px 0;border-top:2px solid var(--ink)}
+
+  /* Cabeçalho */
+  header{background:rgba(243,242,238,.92);border-bottom:2px solid var(--ink);backdrop-filter:blur(10px)}
+  nav{padding:12px 28px}
+  .logo{font-family:var(--display);font-weight:400;font-size:1.6rem;letter-spacing:.02em;text-transform:uppercase}
+  .logo i{color:var(--pink)}
+  nav ul{font-family:var(--mono);font-size:.74rem;letter-spacing:.12em;text-transform:uppercase;color:var(--ink)}
+  nav ul a{padding-bottom:3px;border-bottom:2px solid transparent}
+  nav ul a:hover{color:var(--ink);border-color:var(--violet)}
+
+  /* Botões */
+  .btn{font-weight:600;border:2px solid var(--ink);color:var(--ink);padding:13px 26px;transition:.15s}
+  .btn.main{background:var(--ink);color:var(--paper);border-color:var(--ink)}
+  .btn:hover{transform:translate(-2px,-2px);box-shadow:4px 4px 0 var(--violet);border-color:var(--ink)}
+
+  /* Início */
+  .hero{background:none;min-height:auto;display:block;padding:104px 0 70px}
+  .hero-meta{display:flex;justify-content:space-between;gap:16px;font-family:var(--mono);font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;border-bottom:2px solid var(--ink);padding-bottom:10px;margin-bottom:44px}
+  .hero .wrap{display:block}
+  .hero-grid{display:grid;grid-template-columns:1.35fr 1fr;gap:56px;align-items:center}
+  .hero h1{font-size:clamp(2.7rem,6.6vw,6.1rem);font-weight:400}
+  .hero h1 span{color:var(--paper);background:var(--violet);display:inline-block;padding:0 .1em;margin-top:.06em}
+  .hero p{color:#2B2723;max-width:540px;font-size:1.1rem;margin:28px 0 34px}
+  .hero .foto{position:relative;border:3px solid var(--ink);border-radius:26px;background:#8D958B;aspect-ratio:4/5;transform:rotate(-2deg);box-shadow:12px 12px 0 var(--pink);overflow:visible}
+  .hero .foto img{border-radius:23px}
+  .hero .sticker{position:absolute;right:-26px;top:-30px;width:118px;height:118px;border-radius:50%;background:var(--lime);color:var(--ink);display:grid;place-items:center;text-align:center;font-family:var(--display);font-size:1.15rem;line-height:1.02;text-transform:uppercase;transform:rotate(12deg);border:3px solid var(--ink)}
+  .barcode{height:38px;width:150px;background:repeating-linear-gradient(90deg,var(--ink) 0 2px,transparent 2px 4px,var(--ink) 4px 5px,transparent 5px 9px,var(--ink) 9px 12px,transparent 12px 14px)}
+  .hero .barcode{position:absolute;left:14px;bottom:-54px}
+
+  /* Faixa em movimento */
+  .marquee{background:var(--lime);color:var(--ink);border-block:2px solid var(--ink);overflow:hidden;white-space:nowrap;padding:12px 0}
+  .marquee div{display:inline-block;animation:rola 32s linear infinite;font-family:var(--display);font-size:1.7rem;text-transform:uppercase;letter-spacing:.03em}
+  .marquee span{margin:0 22px}
+  @keyframes rola{to{transform:translateX(-50%)}}
+  @media(prefers-reduced-motion:reduce){.marquee div{animation:none}}
+
+  /* Números */
+  .numbers{background:var(--violet);color:var(--paper);padding:60px 0;border-bottom:2px solid var(--ink)}
+  .numbers b{font-family:var(--display);font-weight:400;font-size:clamp(3.2rem,6.4vw,5.2rem);color:var(--lime);letter-spacing:.01em}
+  .numbers small{font-family:var(--mono);font-size:.78rem;letter-spacing:.06em;text-transform:uppercase;font-weight:400;margin-top:10px;color:#EDE5FF}
+  .numbers+section{border-top:0}
+
+  /* Frentes */
+  .tk{border:2px solid var(--ink);border-radius:22px;padding:28px;background:var(--card);color:var(--ink);transition:.15s}
+  .tk:nth-child(1){background:var(--pink)}
+  .tk:nth-child(2){background:var(--violet);color:var(--paper)}
+  .tk:nth-child(3){background:var(--ink);color:var(--paper)}
+  .tk:nth-child(4){background:var(--lime)}
+  .tk:hover{transform:translate(-4px,-4px);box-shadow:8px 8px 0 var(--ink);border-color:var(--ink)}
+  .tk .n{font-family:var(--mono);color:inherit;opacity:.75}
+  .tk h3{font-family:var(--display);font-weight:400;text-transform:uppercase;font-size:2rem;letter-spacing:.01em;margin:14px 0 12px;line-height:1}
+  .tk p{color:inherit;opacity:.92}
+  .tk em{color:inherit;font-weight:600;text-decoration:underline;text-underline-offset:4px}
+
+  /* Sobre */
+  .about .foto{border:3px solid var(--ink);border-radius:26px;transform:rotate(2deg);box-shadow:10px 10px 0 var(--violet);background:#8D958B}
+  .about p{color:#2B2723}
+  .about strong{color:var(--ink);font-weight:600;background:linear-gradient(transparent 55%,rgba(200,240,60,.85) 55%)}
+  .areas span,.areas span{border:2px solid var(--ink);color:var(--ink);background:transparent;font-weight:500}
+
+  /* Projetos */
+  .filters button{border:2px solid var(--ink);color:var(--ink);font-family:var(--mono);font-size:.76rem;letter-spacing:.1em;text-transform:uppercase;padding:9px 20px}
+  .filters button:hover{background:var(--card);color:var(--ink)}
+  .filters button.on{background:var(--ink);color:var(--paper);border-color:var(--ink)}
+  .proj{background:var(--card);border:2px solid var(--ink);border-radius:22px;transition:.15s}
+  .proj:hover{border-color:var(--ink);transform:translate(-4px,-4px);box-shadow:8px 8px 0 var(--ink)}
+  .proj .thumb{border-bottom:2px solid var(--ink)}
+  .proj .cat{font-family:var(--mono);font-size:.7rem;letter-spacing:.12em;color:var(--violet);font-weight:500}
+  .proj h3{font-size:1.3rem;line-height:1.15}
+  .proj p{color:var(--mute)}
+  .badge{background:var(--ink);color:var(--paper)}
+
+
+  /* Capas com print do trabalho: moldura estilo pôster */
+  .proj .thumb.img{padding:22px;display:grid;place-items:center}
+  .proj .thumb.img img{width:auto;height:auto;max-width:100%;max-height:100%;margin:0;object-fit:contain;border:2px solid var(--ink);border-radius:10px;box-shadow:6px 6px 0 var(--ink);background:#fff;transform:rotate(-1.5deg);transition:.25s}
+  .proj:hover .thumb.img img{transform:rotate(0) scale(1.03)}
+
+  /* Trajetória */
+  .timeline{border:0;margin:0;border-bottom:2px solid var(--ink)}
+  .job{display:grid;grid-template-columns:210px 1fr;column-gap:40px;padding:34px 0;border-top:2px solid var(--ink)}
+  .job::before{display:none}
+  .job>*{grid-column:2}
+  .job .when{grid-column:1;grid-row:1/span 4;font-family:var(--display);font-weight:400;font-size:1.6rem;letter-spacing:.01em;color:var(--ink);text-transform:uppercase;line-height:1.05}
+  .job h3{font-size:1.55rem;margin:0 0 4px;line-height:1.15}
+  .job .where{color:var(--violet);font-family:var(--mono);font-size:.82rem;letter-spacing:.03em;margin-bottom:14px}
+  .job ul{color:#2B2723;max-width:780px}
+  .job li b{color:var(--ink);font-weight:600}
+  .job.small{padding-bottom:30px}
+
+  /* Ferramentas */
+  .tg{background:var(--card);border:2px solid var(--ink);border-radius:22px}
+  .tg h3{font-family:var(--display);font-weight:400;text-transform:uppercase;font-size:1.7rem;color:var(--ink);margin-bottom:18px;letter-spacing:.01em}
+  .tool{background:#fff;border:2px solid var(--ink);font-weight:500;color:var(--ink)}
+  .tool .ic{border:1px solid #D8D3C8}
+  .tool .ic.mono{background:var(--violet);color:#fff;border:0}
+
+  /* Contato */
+  #contato{background:var(--ink);color:var(--paper);border-top:2px solid var(--ink)}
+  #contato .label{color:var(--paper)}
+  #contato h2{font-size:clamp(3rem,9vw,7.6rem);max-width:1000px;margin-bottom:34px}
+  #contato h2 span{color:var(--pink)}
+  #contato p{color:#CFC8BB;margin:-6px auto 34px;font-size:1.12rem}
+  #contato .btn{border-color:var(--paper);color:var(--paper)}
+  #contato .btn.main{background:var(--pink);border-color:var(--pink);color:var(--ink)}
+  #contato .btn:hover{box-shadow:4px 4px 0 var(--paper)}
+  footer{background:var(--ink);color:#A19A8C;border-top:1px solid #3A352F;font-family:var(--mono);font-size:.74rem;letter-spacing:.1em;text-transform:uppercase;display:flex;align-items:center;justify-content:center;gap:22px;flex-wrap:wrap}
+  footer .barcode{background:repeating-linear-gradient(90deg,#A19A8C 0 2px,transparent 2px 4px,#A19A8C 4px 5px,transparent 5px 9px,#A19A8C 9px 12px,transparent 12px 14px);height:22px;width:110px}
+
+  @media(max-width:860px){
+    .hero-grid{grid-template-columns:1fr;gap:70px}
+    .hero-meta span:nth-child(2){display:none}
+    .hero .foto{max-width:320px;margin:0 auto}
+    .hero .sticker{right:-14px;width:96px;height:96px;font-size:.95rem}
+    .job{grid-template-columns:1fr;row-gap:6px}
+    .job .when{grid-column:1;grid-row:auto;margin-bottom:6px}
+    .about .foto{max-width:300px}
+  }
 </style>
 </head>
 <body>
@@ -312,18 +465,22 @@
   <!-- ====== INÍCIO ====== -->
   <div class="hero">
     <div class="wrap">
-      <div>
-        <span class="label">Marketing · Copy · Design · Social · CRM</span>
-        <h1>Conteúdo que vende e <span>dado que prova.</span></h1>
-        <p>Beni Varjal, profissional de marketing em Recife. Mais de 4 anos entre conteúdo, copy, e-mail, social media e design. Hoje lidero uma operação de conteúdo e já fui responsável por campanhas e estratégias para 5 mercados internacionais.</p>
-        <div class="btns">
-          <a class="btn main" href="#projetos">Ver projetos →</a>
-          <a class="btn" href="#contato">Bora conversar</a>
+      <div class="hero-meta"><span>Portfólio</span><span>Marketing · Copy · Design · Social · CRM</span><span>Recife, Brasil</span></div>
+      <div class="hero-grid">
+        <div>
+          <h1>Conteúdo que vende e <span>dado que prova.</span></h1>
+          <p>Beni Varjal, profissional de marketing em Recife. Mais de 4 anos entre conteúdo, copy, e-mail, social media e design. Hoje lidero uma operação de conteúdo e já fui responsável por campanhas e estratégias para 5 mercados internacionais.</p>
+          <div class="btns">
+            <a class="btn main" href="#projetos">Ver projetos →</a>
+            <a class="btn" href="#contato">Bora conversar</a>
+          </div>
         </div>
+        <div class="foto"><img src="fotos/beni-1.jpg" alt="Beni Varjal sentado em um cubo branco"><div class="sticker">Texto,<br>arte e<br>número</div><div class="barcode" aria-hidden="true"></div></div>
       </div>
-      <div class="foto"><img src="fotos/beni-1.jpg" alt="Beni Varjal sentado em um cubo branco"></div>
     </div>
   </div>
+
+  <div class="marquee" aria-hidden="true"><div><span>Marketing</span><span>✺</span><span>Copy</span><span>✺</span><span>Design</span><span>✺</span><span>Social media</span><span>✺</span><span>E-mail e CRM</span><span>✺</span><span>Marketing</span><span>✺</span><span>Copy</span><span>✺</span><span>Design</span><span>✺</span><span>Social media</span><span>✺</span><span>E-mail e CRM</span><span>✺</span></div></div>
 
   <!-- ====== NÚMEROS ====== -->
   <div class="numbers">
@@ -339,7 +496,7 @@
   <section id="trilhas">
     <div class="wrap">
       <span class="label">Onde eu entro</span>
-      <h2>Quatro frentes. Uma só cabeça estratégica.</h2>
+      <h2>Quatro áreas de atuação</h2>
       <div class="tracks">
         <a class="tk" href="#projetos" data-go="Copy"><span class="n">01</span><h3>Copy e Conteúdo</h3><p>Texto com objetivo: ranquear, converter ou nutrir. Artigos e landing pages com SEO, chatbot, lançamentos e linha editorial para uma operação inteira.</p><em>Ver trabalhos de copy →</em></a>
         <a class="tk" href="#projetos" data-go="Design"><span class="n">02</span><h3>Design</h3><p>Formado em Design Gráfico: carrosséis, identidade visual, apresentações e peças promocionais. Briefing bom na entrada, entrega consistente na saída.</p><em>Ver trabalhos de design →</em></a>
@@ -366,8 +523,8 @@
   <!-- ====== PROJETOS ====== -->
   <section id="projetos">
     <div class="wrap">
-      <span class="label">Trabalhos selecionados</span>
-      <h2>Menos promessa, mais prova.</h2>
+      <span class="label">Portfólio</span>
+      <h2>Projetos selecionados</h2>
       <div class="filters" id="filtros">
         <button class="on" data-f="all">Todos</button>
         <button data-f="Copy">Copy</button>
@@ -382,8 +539,8 @@
   <!-- ====== EXPERIÊNCIAS ====== -->
   <section id="experiencias">
     <div class="wrap">
-      <span class="label">Trajetória</span>
-      <h2>Por onde eu já passei.</h2>
+      <span class="label">Carreira</span>
+      <h2>Experiência profissional</h2>
       <div class="timeline">
         <div class="job">
           <div class="when">09/2026 — ATUAL</div>
@@ -444,7 +601,7 @@
   <section id="ferramentas">
     <div class="wrap">
       <span class="label">Ferramentas</span>
-      <h2>O que tem na minha bancada.</h2>
+      <h2>Ferramentas que eu uso</h2>
       <div class="toolgroups">
         <div class="tg"><h3>Conteúdo e SEO</h3><div class="tools">
           <span class="tool" data-d="wordpress.org">WordPress</span>
@@ -473,7 +630,7 @@
   <section id="contato">
     <div class="wrap">
       <span class="label">Contato</span>
-      <h2>Tem uma ideia? Vamos tirá-la do <span>rascunho.</span></h2>
+      <h2>Vamos <span>conversar?</span></h2>
       <p>Vaga aberta, projeto novo ou um desafio de conteúdo? Entre em contato comigo pelo WhatsApp abaixo.</p>
       <div class="links">
         <a class="btn main" href="mailto:benivarjal@gmail.com">benivarjal@gmail.com</a>
@@ -484,7 +641,7 @@
   </section>
 </main>
 
-<footer>© <span id="ano"></span> Beni Varjal · Recife, Brasil</footer>
+<footer><span>Beni Varjal · Recife, Brasil</span><span class="barcode" aria-hidden="true"></span></footer>
 
 <div class="modal" id="modal">
   <button class="close" id="fechar" aria-label="Fechar">×</button>
@@ -521,7 +678,7 @@ const PROJETOS = [
     titulo: "Reduzi de 4h para 1h a criação de lotes de 20 artigos com IA",
     tags: ["Copy"], selo: "Automação com IA · Pubnew",
     resumo: "Encontrei o gargalo da produção em massa e criei uma solução com ChatGPT e WordPress.",
-    cor: "#8B5CF6", arte: "flow",
+    cor: "#7B3CFF", arte: "flow",
     papel: "Líder de conteúdo e redação",
     blocos: [
       {tipo:"textos", itens:[
@@ -545,7 +702,7 @@ const PROJETOS = [
     titulo: "Design de carrosséis para o Fueda Bar",
     tags: ["Design","Social Media"], selo: "Design · Fueda Bar",
     resumo: "Como manter a constância visual em uma marca de identidade forte e disruptiva.",
-    cor: "#E8452A",
+    cor: "#FF4FA3",
     fan: ["fueda/horoscopo/2.jpg","fueda/mito-verdade/1.jpg","fueda/halloween/1.jpg"],
     badge: "4 carrosséis · 24 lâminas",
     papel: "Design das publicações",
@@ -567,7 +724,7 @@ const PROJETOS = [
     titulo: "Conteúdo para noivas: Reels, bastidores e histórias reais",
     tags: ["Social Media","Copy"], selo: "B2C · Suzana Freire Eventos",
     resumo: "Calendário editorial, roteiros, copy e edição para quem quer casar e contratar assessoria.",
-    cor: "#E9B9C6",
+    cor: "#C8F03C",
     fan: ["danni/02.jpg","danni/04.jpg","danni/06.jpg"],
     badge: "Exemplos: Reels + carrossel",
     papel: "Calendário editorial, roteiros, copy de carrosséis e legendas, edição de vídeos e muito mais",
@@ -587,7 +744,7 @@ const PROJETOS = [
     titulo: "Automação de boas-vindas: abertura de 17,3% para 49,8%",
     tags: ["E-mail"], selo: "E-mail e CRM · Zest Global",
     resumo: "Três ajustes na primeira impressão do e-mail: assunto, pre-header e remetente.",
-    cor: "#DFFF5E", arte: "zest",
+    cor: "#FF4FA3", arte: "zest",
     papel: "Analista de e-mail marketing e retenção",
     blocos: [
       {tipo:"textos", itens:[
@@ -606,7 +763,7 @@ const PROJETOS = [
     titulo: "Reclamações de spam zeradas: diagnóstico de entregabilidade",
     tags: ["E-mail"], selo: "E-mail e CRM · Zest Global",
     resumo: "Reputação de domínio boa, entregabilidade ruim: achei a causa no comportamento do leitor.",
-    cor: "#18202A", arte: "spam",
+    cor: "#0D0D0D", arte: "spam",
     papel: "Analista de e-mail marketing e retenção",
     blocos: [
       {tipo:"textos", itens:[
@@ -628,7 +785,7 @@ const PROJETOS = [
     titulo: "Captação para a Imersão SF: conteúdo para assessores de eventos",
     tags: ["Social Media","Copy","Design"], selo: "B2B · Método SF",
     resumo: "Carrossel e Reels que levam profissionais da dor ao convite.",
-    cor: "#C9A24A",
+    cor: "#7B3CFF",
     fan: ["metodo-sf/carrossel/1.jpg","metodo-sf/carrossel/3.jpg","metodo-sf/carrossel/7.jpg"],
     badge: "Exemplos: carrossel + Reels",
     papel: "Calendário editorial, roteiros, copy de carrosséis e legendas, design e edição de vídeos",
@@ -647,7 +804,7 @@ const PROJETOS = [
     titulo: "Comunidade no WhatsApp que quase triplicou as vendas do lançamento",
     tags: ["Copy"], selo: "B2B · Método SF",
     resumo: "Mensagens em 3 passos para aquecer o público da Imersão SF antes do convite.",
-    cor: "#18202A", arte: "chat",
+    cor: "#0D0D0D", arte: "chat",
     papel: "Copy das mensagens",
     blocos: [
       {tipo:"aviso", p:"Exemplos reais de mensagens enviadas à comunidade, em ordem de funil: conteúdo, convite e urgência. Não são todas."},
@@ -828,7 +985,7 @@ Conta pra gente nos comentários o que acharam dessa aula.`}
     titulo: "Design de palestra: 40 telas para o Método SF",
     tags: ["Design"], selo: "B2B · Método SF",
     resumo: "“Elegância Além da Estética”, organizada em uma linguagem visual única.",
-    cor: "#C9C3B4",
+    cor: "#C8F03C",
     capa: "metodo-sf/1.jpg",
     papel: "Design da apresentação",
     blocos: [
@@ -843,7 +1000,7 @@ Conta pra gente nos comentários o que acharam dessa aula.`}
     titulo: "Identidade visual completa para uma psicóloga",
     tags: ["Design"], selo: "Identidade visual · Thayná Lima",
     resumo: "Do símbolo às aplicações: uma marca que transmite cuidado e transformação.",
-    cor: "#5E7F6E",
+    cor: "#7B3CFF",
     capa: "thayna/1.jpg", pos: "28% 50%",
     papel: "Criação da identidade visual",
     blocos: [
@@ -859,7 +1016,7 @@ Conta pra gente nos comentários o que acharam dessa aula.`}
     titulo: "Peças de divulgação da turnê Irmãos",
     tags: ["Design"], selo: "Design promocional · Show",
     resumo: "Artes em vários formatos, a partir da identidade visual do evento.",
-    cor: "#F0A93A",
+    cor: "#FF4FA3",
     capa: "irmaos/1.jpg",
     papel: "Design das peças",
     blocos: [
@@ -976,7 +1133,7 @@ function filtrar(f){
 }
 botoes.forEach(b => b.onclick = () => filtrar(b.dataset.f));
 document.querySelectorAll('[data-go]').forEach(a => a.addEventListener('click', () => filtrar(a.dataset.go)));
-document.getElementById('ano').textContent = new Date().getFullYear();
+
 
 /* Ícones das ferramentas: logo oficial (favicon do site da ferramenta) ou ícone genérico */
 const GENERICOS = {
