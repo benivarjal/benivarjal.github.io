@@ -343,7 +343,7 @@
 
   /* Início */
   .hero{background:none;min-height:auto;display:block;padding:104px 0 70px}
-  .hero-meta{display:flex;justify-content:space-between;gap:16px;font-family:var(--mono);font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;border-bottom:2px solid var(--ink);padding-bottom:10px;margin-bottom:44px}
+  .hero-meta{display:flex;justify-content:space-between;gap:16px;font-family:var(--mono);font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;padding-bottom:0;margin-bottom:36px}
   .hero .wrap{display:block}
   .hero-grid{display:grid;grid-template-columns:1.35fr 1fr;gap:56px;align-items:center}
   .hero h1{font-size:clamp(2.7rem,6.6vw,6.1rem);font-weight:400}
@@ -446,6 +446,64 @@
     .job .when{grid-column:1;grid-row:auto;margin-bottom:6px}
     .about .foto{max-width:300px}
   }
+
+  /* =========================================================
+     DENTRO DOS PROJETOS: mesma identidade do site (papel claro, Anton, bordas grossas)
+     ========================================================= */
+  .modal{
+    --bg:#F3F2EE; --panel:#FBFAF7; --line:#0D0D0D; --text:#0D0D0D; --mute:#4A453F;
+    --accent:#7B3CFF; --purple:#7B3CFF;
+    --display:'Anton','Oswald','Arial Narrow',Impact,sans-serif;
+    background-color:#F3F2EE;
+    background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='180' height='180'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.8' numOctaves='2' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 .08 0'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>");
+    color:#0D0D0D;
+  }
+  .modal .close{top:14px;right:18px;width:46px;height:46px;border-radius:50%;background:#C8F03C;border:2px solid #0D0D0D;color:#0D0D0D;font-size:1.7rem;line-height:1;display:grid;place-items:center;padding:0 0 3px;box-shadow:3px 3px 0 #0D0D0D}
+  .modal .close:hover{transform:translate(-1px,-1px)}
+  .modal .meta{display:inline-block;font-family:var(--mono);font-size:.72rem;letter-spacing:.12em;color:#0D0D0D;background:#C8F03C;border:2px solid #0D0D0D;border-radius:99px;padding:4px 12px;margin-bottom:16px}
+  .modal h2{font-family:var(--display);font-weight:400;text-transform:uppercase;letter-spacing:.005em;line-height:.98;font-size:clamp(2.3rem,5.6vw,4.4rem);margin-bottom:18px;color:#0D0D0D}
+  .modal .papel{color:#4A453F;font-size:.98rem;margin:0 0 26px}
+  .modal .papel b{color:#0D0D0D;font-weight:600}
+  .modal .lead{color:#1F1C19}
+  .modal .aviso{background:#C8F03C;border:2px solid #0D0D0D;color:#0D0D0D;font-weight:500}
+  .modal .nota{color:#4A453F}
+  .modal .sub,.modal .car-t{font-family:var(--display);font-weight:400;text-transform:uppercase;letter-spacing:.01em;font-size:1.5rem;color:#0D0D0D;margin:8px 0 14px}
+
+  .sec{background:#fff;border:2px solid #0D0D0D;border-radius:18px;box-shadow:5px 5px 0 #0D0D0D}
+  .sec h4{font-family:var(--mono);font-weight:500;color:#7B3CFF;letter-spacing:.12em}
+  .sec p,.sec li{color:#2B2723}
+  .passos div{border:2px solid #0D0D0D;border-radius:18px;background:#fff;box-shadow:5px 5px 0 #0D0D0D}
+  .passos div:nth-child(1){background:#FF4FA3}
+  .passos div:nth-child(2){background:#7B3CFF;color:#F3F2EE}
+  .passos div:nth-child(3){background:#C8F03C}
+  .passos span{font-family:var(--display);font-size:1.6rem;color:inherit;letter-spacing:.02em}
+  .passos h5{font-family:var(--display);font-weight:400;text-transform:uppercase;font-size:1.7rem;letter-spacing:.01em}
+  .passos p{color:inherit}
+  .modal .nums div{background:#C8F03C;color:#0D0D0D;border:2px solid #0D0D0D;border-radius:18px;box-shadow:5px 5px 0 #0D0D0D}
+  .modal .nums div:nth-child(3n+1){background:#C8F03C}
+  .modal .nums div:nth-child(3n+2){background:#FF4FA3}
+  .modal .nums div:nth-child(3n+3){background:#7B3CFF;color:#F3F2EE}
+  .modal .nums b{font-family:var(--display);font-weight:400;font-size:2.8rem;letter-spacing:.01em}
+  .modal .nums small{font-weight:500}
+  .modal .res{background:#fff;color:#2B2723;border:2px solid #0D0D0D;border-left:10px solid #7B3CFF;border-radius:14px;box-shadow:5px 5px 0 #0D0D0D}
+  .modal .res b{color:#7B3CFF;font-family:var(--display);font-weight:400;text-transform:uppercase;letter-spacing:.02em;font-size:1.15rem}
+
+  .track{border:2px solid #0D0D0D;border-radius:16px;box-shadow:6px 6px 0 #0D0D0D}
+  .nav{background:#0D0D0D;color:#C8F03C;border:2px solid #F3F2EE}
+  .dots i{background:#CBC7BC}
+  .dots i.on{background:#7B3CFF}
+  .dots .cnt{color:#4A453F;font-family:var(--mono)}
+  .modal .fig img,.modal .gal img{border:2px solid #0D0D0D;box-shadow:5px 5px 0 #0D0D0D;border-radius:12px}
+  .modal .fig figcaption{color:#4A453F}
+  .modal .vids video{border:2px solid #0D0D0D;box-shadow:5px 5px 0 #0D0D0D;border-radius:14px}
+
+  /* Chat de WhatsApp continua escuro (é a cara do app), com moldura do site */
+  .wa{border:2px solid #0D0D0D;box-shadow:6px 6px 0 #0D0D0D}
+  .wa-top i{background:#C8F03C;color:#0D0D0D}
+  .wa-tabs button{color:#B9B4AA;border-color:#2A3440}
+  .wa-tabs button.on{background:#C8F03C;color:#0D0D0D;border-color:#C8F03C}
+  .wa-tag{color:#C8F03C}
+  @media(max-width:700px){.modal{padding:76px 16px}.modal .close{top:12px;right:12px}}
 </style>
 </head>
 <body>
