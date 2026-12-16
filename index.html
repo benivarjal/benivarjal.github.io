@@ -1,0 +1,1002 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Beni Varjal — Marketing, Copy, Design e CRM</title>
+<meta name="description" content="Portfólio de Beni Varjal, profissional de marketing em Recife: copy, e-mail marketing, social media e design. Líder de conteúdo e formado em Design Gráfico.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#10151C;
+    --panel:#18202A;
+    --line:#2A3440;
+    --text:#F1F1EA;
+    --mute:#A3ABB5;
+    --accent:#DFFF5E;   /* verde-limão do seu portfólio. Troque aqui para mudar o site todo */
+    --blue:#2B3BD6;
+    --purple:#8B5CF6;
+    --display:'Space Grotesk',system-ui,-apple-system,'Segoe UI','Helvetica Neue',Arial,sans-serif;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{font-family:'Inter',system-ui,-apple-system,'Segoe UI','Helvetica Neue',Arial,sans-serif;background:var(--bg);color:var(--text);line-height:1.65;font-size:17px;-webkit-font-smoothing:antialiased}
+  h1,h2,h3{font-family:var(--display);line-height:1.06;letter-spacing:-.025em}
+  a{color:inherit;text-decoration:none}
+  .wrap{max-width:1120px;margin:0 auto;padding:0 28px}
+  .label{font-family:var(--display);font-size:.78rem;letter-spacing:.18em;text-transform:uppercase;color:var(--accent);margin-bottom:14px;display:block}
+
+  header{position:fixed;inset:0 0 auto 0;z-index:20;backdrop-filter:blur(14px);background:rgba(16,21,28,.78);border-bottom:1px solid var(--line)}
+  nav{display:flex;justify-content:space-between;align-items:center;max-width:1120px;margin:0 auto;padding:16px 28px}
+  .logo{font-family:var(--display);font-weight:700;font-size:1.2rem}
+  .logo i{color:var(--accent);font-style:normal}
+  nav ul{display:flex;gap:26px;list-style:none;font-size:.9rem;color:var(--mute)}
+  nav ul a:hover{color:var(--text)}
+
+  /* Hero */
+  .hero{min-height:100vh;display:flex;align-items:center;padding:110px 0 70px}
+  .hero{background:radial-gradient(60% 50% at 85% 20%,rgba(139,92,246,.28),transparent 70%)}
+  .hero .wrap{display:grid;grid-template-columns:1.25fr 1fr;gap:56px;align-items:center}
+  .hero h1{font-size:clamp(2.5rem,5.8vw,4.8rem);font-weight:700}
+  .hero h1 span{color:var(--accent);display:block}
+  .hero p{max-width:520px;color:var(--mute);font-size:1.12rem;margin:26px 0 34px}
+  .hero .foto{border-radius:24px;overflow:hidden;aspect-ratio:4/5;background:var(--panel);transform:rotate(2deg);box-shadow:14px 14px 0 var(--purple)}
+  .hero .foto img{width:100%;height:100%;object-fit:cover;display:block}
+  .btn{display:inline-flex;gap:10px;align-items:center;padding:14px 26px;border-radius:99px;font-weight:500;border:1px solid var(--line);transition:.2s}
+  .btn.main{background:var(--accent);color:#10151C;border-color:var(--accent)}
+  .btn:hover{transform:translateY(-2px);border-color:var(--accent)}
+  .btns{display:flex;gap:14px;flex-wrap:wrap}
+
+  /* Números */
+  .numbers{background:var(--purple);color:#fff;padding:54px 0}
+  .numbers .wrap{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:30px}
+  .numbers b{font-family:var(--display);font-size:clamp(2.4rem,5vw,3.6rem);display:block;line-height:1;color:var(--accent)}
+  .numbers small{font-size:.95rem;display:block;margin-top:8px;font-weight:500}
+
+  section{padding:100px 0;border-top:1px solid var(--line)}
+  .numbers+section{border-top:0}
+  h2{font-size:clamp(2rem,4.5vw,3.2rem);font-weight:700;margin-bottom:44px;max-width:760px}
+
+  /* Sobre */
+  .about{display:grid;grid-template-columns:330px 1fr;gap:60px;align-items:start}
+  .about .foto{aspect-ratio:4/5;border-radius:22px;overflow:hidden;background:var(--panel)}
+  .about .foto img{width:100%;height:100%;object-fit:cover}
+  .about p{color:var(--mute);font-size:1.08rem}
+  .about p+p{margin-top:18px}
+  .about strong{color:var(--text);font-weight:500}
+  .areas{display:flex;flex-wrap:wrap;gap:10px;margin-top:28px}
+  .areas span{border:1px solid var(--accent);color:var(--accent);padding:6px 16px;border-radius:99px;font-size:.88rem}
+
+  /* Experiências */
+  .timeline{border-left:1px solid var(--line);margin-left:6px}
+  .job{position:relative;padding:0 0 42px 38px}
+  .job::before{content:"";position:absolute;left:-6px;top:8px;width:11px;height:11px;border-radius:50%;background:var(--accent);box-shadow:0 0 0 5px rgba(223,255,94,.15)}
+  .job .when{font-size:.82rem;color:var(--accent);font-family:var(--display);letter-spacing:.08em}
+  .job h3{font-size:1.4rem;margin:6px 0 2px}
+  .job .where{color:var(--mute);margin-bottom:10px}
+  .job ul{color:var(--mute);padding-left:18px;max-width:760px;font-size:.97rem}
+  .job li+li{margin-top:5px}
+  .job li b{color:var(--text);font-weight:500}
+  .job.small{padding-bottom:28px}
+  .job.small h3{font-size:1.15rem}
+
+  /* Ferramentas */
+  .toolgroups{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:22px}
+  .tg{background:var(--panel);border:1px solid var(--line);border-radius:20px;padding:26px}
+  .tg h3{font-size:1.1rem;margin-bottom:16px;color:var(--accent)}
+  .tools{display:flex;flex-wrap:wrap;gap:9px}
+  .tool{padding:8px 16px;border-radius:99px;border:1px solid var(--line);font-size:.92rem}
+
+  /* Projetos */
+  .filters{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:34px}
+  .filters button{font:inherit;font-size:.9rem;padding:9px 20px;border-radius:99px;border:1px solid var(--line);background:transparent;color:var(--mute);cursor:pointer;transition:.2s}
+  .filters button:hover{color:var(--text)}
+  .filters button.on{background:var(--accent);color:#10151C;border-color:var(--accent)}
+  .projects{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:22px}
+  .proj{cursor:pointer;border-radius:20px;overflow:hidden;background:var(--panel);border:1px solid var(--line);transition:.25s;text-align:left;font:inherit;color:inherit;padding:0}
+  .proj:hover{border-color:var(--accent);transform:translateY(-4px)}
+  .proj .thumb{aspect-ratio:4/3;display:grid;place-items:center;overflow:hidden;color:#10151C;text-align:center;padding:14px}
+  .proj .thumb img{width:100%;height:100%;object-fit:cover;transition:.4s;margin:-14px;padding:0}
+  .proj .thumb.img{padding:0}
+  .proj .thumb.img img{margin:0}
+  .proj:hover .thumb img{transform:scale(1.05)}
+  .proj .thumb b{font-family:var(--display);font-size:3.4rem;display:block;line-height:1}
+  .proj .thumb small{font-size:.9rem;font-weight:500}
+  .proj .info{padding:20px 22px 24px}
+  .proj .cat{font-size:.74rem;letter-spacing:.14em;text-transform:uppercase;color:var(--accent);font-family:var(--display)}
+  .proj h3{font-size:1.3rem;margin:6px 0}
+  .proj p{color:var(--mute);font-size:.95rem}
+
+  /* Trilhas */
+  .tracks{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px}
+  .tk{display:block;background:var(--panel);border:1px solid var(--line);border-radius:20px;padding:26px;transition:.25s}
+  .tk:hover{border-color:var(--purple);transform:translateY(-4px)}
+  .tk .n{font-family:var(--display);color:var(--purple);font-size:.85rem;letter-spacing:.12em}
+  .tk h3{font-size:1.4rem;margin:12px 0 10px}
+  .tk p{color:var(--mute);font-size:.96rem}
+  .tk em{display:block;margin-top:16px;font-style:normal;color:var(--accent);font-size:.88rem}
+  .areas span{border-color:var(--purple);color:#C9B8FF}
+
+  /* Carrossel, vídeo e selos */
+  .proj .cat{display:inline-block}
+  .thumb.fan{position:relative;overflow:hidden}
+  .thumb.fan img{position:absolute;width:46%;height:auto;margin:0;border-radius:10px;box-shadow:0 10px 30px rgba(0,0,0,.45);top:14%;transition:.4s}
+  .thumb.fan .f0{left:10%;transform:rotate(-8deg)}
+  .thumb.fan .f1{left:27%;transform:rotate(0);z-index:2;top:9%}
+  .thumb.fan .f2{left:44%;transform:rotate(8deg);z-index:1}
+  .proj:hover .thumb.fan .f0{transform:rotate(-12deg) translateX(-8px)}
+  .proj:hover .thumb.fan .f2{transform:rotate(12deg) translateX(8px)}
+  .badge{position:absolute;left:12px;bottom:12px;z-index:5;background:#10151C;color:var(--accent);font-size:.78rem;padding:5px 12px;border-radius:99px;font-weight:500}
+  .modal .vids{display:flex;gap:16px;flex-wrap:wrap;margin-bottom:26px}
+  .modal .vids video{max-width:100%;border-radius:14px;background:#000;border:1px solid var(--line)}
+  .car{margin:0 0 34px}
+  .car-t{font-family:var(--display);color:var(--accent);margin-bottom:12px}
+  .car-w{position:relative;max-width:520px;margin:0 auto}
+  .track{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:0;border-radius:16px;border:1px solid var(--line);scrollbar-width:none}
+  .track::-webkit-scrollbar{display:none}
+  .track img{flex:0 0 100%;width:100%;scroll-snap-align:center;display:block}
+  .nav{position:absolute;top:50%;transform:translateY(-50%);width:44px;height:44px;border-radius:50%;border:0;background:rgba(16,21,28,.85);color:var(--accent);font-size:1.7rem;line-height:1;cursor:pointer;z-index:3}
+  .nav.prev{left:-22px}.nav.next{right:-22px}
+  .dots{display:flex;gap:7px;justify-content:center;align-items:center;margin-top:14px}
+  .dots i{width:8px;height:8px;border-radius:50%;background:var(--line);transition:.2s}
+  .dots i.on{background:var(--purple);width:22px;border-radius:99px}
+  .dots .cnt{color:var(--mute);font-size:.85rem;margin-right:10px}
+  @media(max-width:620px){.nav.prev{left:6px}.nav.next{right:6px}}
+
+  /* Capas desenhadas */
+  .thumb.artw{padding:0;display:block;position:relative}
+  .art{position:absolute;inset:0;padding:22px;display:flex;flex-direction:column;justify-content:space-between;align-items:flex-start;gap:10px}
+  .art{text-align:left}
+  .art .chip{background:rgba(16,21,28,.9);color:var(--accent);font-size:.76rem;padding:5px 12px;border-radius:99px;font-weight:500}
+  .art .big{font-family:var(--display);font-weight:700;font-size:clamp(2.6rem,6vw,3.6rem);line-height:1}
+  .art small{font-size:.9rem;font-weight:500}
+  .art.zest{color:#10151C}
+  .art.zest .bars{width:100%;display:grid;gap:8px}
+  .art.zest .bars div{display:grid;grid-template-columns:48px 1fr auto;align-items:center;gap:10px;font-size:.78rem;font-weight:500}
+  .art.zest .bars em{font-style:normal;opacity:.7}
+  .art.zest .bars span{height:12px;border-radius:99px;background:rgba(16,21,28,.25);display:block}
+  .art.zest .bars .on span{background:#10151C}
+  .art.zest .bars i{font-style:normal;font-family:var(--display);font-weight:700}
+  .art.pub{color:#fff}
+  .art.pub .chip{background:#fff;color:#4C2BB8}
+  .art.pub .doc{background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.35);border-radius:12px;padding:12px 14px;width:62%;display:grid;gap:7px}
+  .art.pub .doc i{display:block;height:7px;border-radius:99px;background:rgba(255,255,255,.7)}
+  .art.pub .doc i.h{height:11px;width:70%;background:#fff}
+  .art.pub .doc i.s{width:55%}
+  .art.chat{color:#fff}
+  .art.chat .bub{background:var(--accent);color:#10151C;padding:9px 16px;border-radius:16px 16px 16px 4px;font-weight:500;font-size:.95rem}
+  .art.chat .bub b{font-family:var(--display);margin-right:6px;font-size:inherit;display:inline;line-height:inherit}
+  .art.chat .b2{align-self:flex-end;background:var(--purple);color:#fff;border-radius:16px 16px 4px 16px}
+  .art.chat .b3{background:#fff}
+  .modal .sub{font-family:var(--display);color:var(--accent);margin:6px 0 12px}
+  .modal .vids video{height:min(62vh,440px);width:auto}
+  .thumb.img .badge{z-index:5}
+  .thumb.img{position:relative}
+
+  /* Cases */
+  .modal .papel{color:var(--mute);font-size:.95rem;margin:-2px 0 24px}
+  .modal .papel b{color:var(--text);font-weight:500}
+  .secs{display:grid;gap:16px;margin:0 0 30px}
+  .secs.n3{grid-template-columns:repeat(3,1fr)}
+  .secs.n2{grid-template-columns:repeat(2,1fr)}
+  .sec{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:20px 22px}
+  .sec h4{font-family:var(--display);color:var(--accent);font-size:.78rem;letter-spacing:.14em;text-transform:uppercase;margin-bottom:10px}
+  .sec p,.sec li{color:var(--mute);font-size:.95rem;line-height:1.6}
+  .sec ul{padding-left:18px;display:grid;gap:6px}
+  .passos{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:0 0 30px}
+  .passos div{border:1px solid var(--purple);border-radius:16px;padding:20px 22px;background:rgba(139,92,246,.1)}
+  .passos span{font-family:var(--display);color:var(--purple);font-size:.9rem;letter-spacing:.1em}
+  .passos h5{font-family:var(--display);font-size:1.3rem;margin:6px 0 6px}
+  .passos p{color:var(--mute);font-size:.92rem}
+  @media(max-width:800px){.secs.n3,.secs.n2,.passos{grid-template-columns:1fr}}
+  /* Capa de fluxo */
+  .art.flow{color:#fff}
+  .art.flow .chip{background:#fff;color:#4C2BB8}
+  .art.flow .steps{width:100%;display:grid;grid-template-columns:1fr auto 1fr auto 1fr;align-items:stretch;gap:6px}
+  .art.flow .arr{align-self:center;font-size:1.3rem;color:#fff;opacity:.85}
+  .art.flow .st{border-radius:14px;padding:12px 10px;min-width:0;display:flex;flex-direction:column;gap:2px;text-align:left}
+  .art.flow .st small{font-size:.64rem;letter-spacing:.06em;text-transform:uppercase;opacity:.85}
+  .art.flow .st b{font-family:var(--display);font-size:1.7rem;line-height:1.1;display:block}
+  .art.flow .st em{font-style:normal;font-size:.7rem;opacity:.85;white-space:nowrap}
+  .art.flow .bad{background:rgba(255,255,255,.18);border:1px dashed rgba(255,255,255,.6)}
+  .art.flow .bad b{text-decoration:line-through;text-decoration-thickness:3px}
+  .art.flow .ia{background:#10151C;color:var(--accent)}
+  .art.flow .ok{background:var(--accent);color:#10151C}
+
+  /* Mensagens estilo WhatsApp */
+  .wa{margin:26px 0;background:#0B141A;border:1px solid var(--line);border-radius:18px;overflow:hidden}
+  .wa-top{display:flex;align-items:center;gap:12px;padding:14px 18px;background:#1F2C34}
+  .wa-top i{width:38px;height:38px;border-radius:50%;background:var(--accent);color:#10151C;display:grid;place-items:center;font-style:normal;font-weight:700;font-family:var(--display)}
+  .wa-top b{display:block;font-size:.98rem}
+  .wa-top small{color:var(--mute);font-size:.78rem}
+  .wa-tabs{display:flex;gap:8px;padding:12px 14px;overflow-x:auto;background:#111B21;border-bottom:1px solid var(--line)}
+  .wa-tabs button{flex:none;border:1px solid var(--line);background:transparent;color:var(--mute);font:inherit;font-size:.82rem;padding:7px 14px;border-radius:999px;cursor:pointer}
+  .wa-tabs button.on{background:var(--accent);color:#10151C;border-color:var(--accent);font-weight:600}
+  .wa-body{padding:18px 14px 22px;max-height:560px;overflow-y:auto}
+  .wa-tag{font-size:.72rem;letter-spacing:.1em;text-transform:uppercase;color:var(--accent);margin:0 0 10px 4px}
+  .wa .bub{background:#202C33;color:#E9EDEF;border-radius:4px 16px 16px 16px;padding:14px 16px 10px;max-width:640px;font-size:.95rem;line-height:1.55}
+  .wa .bub+.bub{margin-top:8px}
+  .wa .bub p{margin:0 0 .85em}
+  .wa .bub b{color:#fff}
+  .wa .bub .lnk{color:#53BDEB;text-decoration:underline}
+  .wa .bub .hora{display:block;text-align:right;color:#8696A0;font-size:.72rem;margin-top:2px}
+  @media(max-width:700px){.wa-body{max-height:480px;padding:14px 10px 18px}.wa .bub{font-size:.9rem;padding:12px 13px 8px}}
+
+  /* Ferramentas com ícone */
+  .tool{display:inline-flex;align-items:center;gap:10px;padding:6px 16px 6px 7px}
+  .tool .ic{width:28px;height:28px;border-radius:8px;background:#fff;display:grid;place-items:center;flex:none;overflow:hidden}
+  .tool .ic img{width:19px;height:19px;display:block}
+  .tool .ic svg{width:17px;height:17px;stroke:#10151C;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+  .tool .ic.mono{background:var(--purple);color:#fff;font-family:var(--display);font-weight:700;font-size:.85rem}
+  html{scroll-padding-top:72px}
+  @media(max-width:700px){
+    .modal .fig{overflow-x:auto;border-radius:14px}
+    .modal .fig img{min-width:640px;border-radius:0;border:0}
+    .modal .fig figcaption{position:sticky;left:0}
+  }
+
+  /* Blocos dos cases */
+  .modal .lead{color:var(--text);font-size:1.12rem;line-height:1.65;max-width:760px;margin:0 0 22px}
+  .modal .aviso{display:inline-block;background:rgba(139,92,246,.18);border:1px solid var(--purple);color:#D8CCFF;border-radius:99px;padding:7px 18px;font-size:.88rem;margin:0 0 26px}
+  .modal .nota{color:var(--mute);font-size:.9rem;font-style:italic;margin:-14px 0 28px;max-width:760px}
+  .secs.n1{grid-template-columns:1fr}
+  .modal .fig{margin:0 0 28px}
+  .modal .fig img{width:100%;border-radius:14px;background:#fff;border:1px solid var(--line);display:block}
+  .modal .fig figcaption{color:var(--mute);font-size:.85rem;margin-top:8px}
+  .modal .gal{margin-bottom:28px}
+  .modal .vids{margin-bottom:28px}
+  .art.spam{color:#fff}
+  .art.spam .chip{background:var(--accent);color:#10151C}
+  .art.spam svg{width:100%;height:68px;display:block;overflow:visible}
+  .art.zest .bars{margin-top:0}
+
+  /* Janela do projeto */
+  .modal{position:fixed;inset:0;z-index:50;background:#0A0E13;overflow-y:auto;display:none;padding:80px 20px}
+  .modal.open{display:block}
+  .modal .box{max-width:900px;margin:0 auto}
+  .modal .close{position:fixed;top:16px;right:24px;font-size:2.4rem;background:none;border:0;color:var(--text);cursor:pointer;z-index:60}
+  .modal h2{margin-bottom:12px}
+  .modal .meta{color:var(--accent);font-family:var(--display);font-size:.82rem;letter-spacing:.14em;text-transform:uppercase}
+  .modal .desc{color:var(--mute);margin:10px 0 28px;max-width:700px}
+  .modal .desc+.desc{margin-top:-14px}
+  .modal .nums{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:16px;margin:0 0 30px}
+  .modal .nums div{background:var(--accent);color:#10151C;border-radius:16px;padding:20px 22px}
+  .modal .nums b{font-family:var(--display);font-size:2.3rem;display:block;line-height:1.05}
+  .modal .nums small{font-weight:500}
+  .modal .gal{display:grid;grid-template-columns:repeat(auto-fit,minmax(380px,1fr));gap:16px;align-items:start}
+  .modal .gal img{width:100%;border-radius:14px;border:1px solid var(--line);display:block}
+  .modal .gal img.wide{grid-column:1/-1}
+  .modal .res{margin-top:30px;padding:22px 26px;border:1px solid var(--line);border-left:3px solid var(--accent);border-radius:12px;background:var(--panel);color:var(--mute)}
+  .modal .res b{color:var(--accent);font-family:var(--display)}
+  .modal .note{margin-top:16px;font-size:.82rem;color:var(--mute)}
+
+  /* Contato */
+  #contato{text-align:center}
+  #contato h2{margin-inline:auto;font-size:clamp(2.4rem,7vw,5rem);max-width:900px}
+  #contato h2 span{color:var(--accent)}
+  #contato p{color:var(--mute);max-width:520px;margin:-14px auto 30px}
+  .links{display:flex;gap:14px;justify-content:center;flex-wrap:wrap}
+  footer{border-top:1px solid var(--line);text-align:center;padding:26px;color:var(--mute);font-size:.88rem}
+
+  @media(max-width:860px){
+    nav ul{gap:14px;font-size:.8rem}
+    nav ul li:nth-child(1),nav ul li:nth-child(4){display:none}
+    nav ul{margin-left:auto}
+    .hero .wrap,.about{grid-template-columns:1fr;gap:36px}
+    .hero .foto{max-width:300px;margin:0 auto}
+    .hero{padding-top:96px}
+    .about .foto{max-width:300px}
+    section{padding:70px 0}
+    .modal .gal{grid-template-columns:1fr}
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <nav>
+    <a href="#" class="logo">beni<i>.</i></a>
+    <ul>
+      <li><a href="#sobre">Sobre</a></li>
+      <li><a href="#projetos">Projetos</a></li>
+      <li><a href="#experiencias">Experiências</a></li>
+      <li><a href="#ferramentas">Ferramentas</a></li>
+      <li><a href="#contato">Contato</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main>
+  <!-- ====== INÍCIO ====== -->
+  <div class="hero">
+    <div class="wrap">
+      <div>
+        <span class="label">Marketing · Copy · Design · Social · CRM</span>
+        <h1>Conteúdo que vende e <span>dado que prova.</span></h1>
+        <p>Beni Varjal, profissional de marketing em Recife. Mais de 4 anos entre conteúdo, copy, e-mail, social media e design. Hoje lidero uma operação de conteúdo e já fui responsável por campanhas e estratégias para 5 mercados internacionais.</p>
+        <div class="btns">
+          <a class="btn main" href="#projetos">Ver projetos →</a>
+          <a class="btn" href="#contato">Bora conversar</a>
+        </div>
+      </div>
+      <div class="foto"><img src="fotos/beni-1.jpg" alt="Beni Varjal sentado em um cubo branco"></div>
+    </div>
+  </div>
+
+  <!-- ====== NÚMEROS ====== -->
+  <div class="numbers">
+    <div class="wrap">
+      <div><b>+5</b><small>mercados internacionais atendidos</small></div>
+      <div><b>49,8%</b><small>de abertura numa automação de boas-vindas (antes: 17,3%)</small></div>
+      <div><b>+2x</b><small>mais vendas em um lançamento</small></div>
+      <div><b>+264%</b><small>de respostas num onboarding</small></div>
+    </div>
+  </div>
+
+  <!-- ====== TRILHAS ====== -->
+  <section id="trilhas">
+    <div class="wrap">
+      <span class="label">Onde eu entro</span>
+      <h2>Quatro frentes. Uma só cabeça estratégica.</h2>
+      <div class="tracks">
+        <a class="tk" href="#projetos" data-go="Copy"><span class="n">01</span><h3>Copy e Conteúdo</h3><p>Texto com objetivo: ranquear, converter ou nutrir. Artigos e landing pages com SEO, chatbot, lançamentos e linha editorial para uma operação inteira.</p><em>Ver trabalhos de copy →</em></a>
+        <a class="tk" href="#projetos" data-go="Design"><span class="n">02</span><h3>Design</h3><p>Formado em Design Gráfico: carrosséis, identidade visual, apresentações e peças promocionais. Briefing bom na entrada, entrega consistente na saída.</p><em>Ver trabalhos de design →</em></a>
+        <a class="tk" href="#projetos" data-go="Social Media"><span class="n">03</span><h3>Social Media</h3><p>Planejamento editorial, Reels, storytelling e roteiro, do B2C emocional ao B2B educativo, sempre com métrica para orientar a próxima pauta.</p><em>Ver trabalhos de social →</em></a>
+        <a class="tk" href="#projetos" data-go="E-mail"><span class="n">04</span><h3>E-mail e CRM</h3><p>Do assunto à reputação de envio: jornadas, automações, segmentação, testes A/B e análise. Abertura de 49,8% em newsletters para cinco mercados.</p><em>Ver trabalhos de e-mail →</em></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====== SOBRE ====== -->
+  <section id="sobre">
+    <div class="wrap about">
+      <div class="foto"><img src="fotos/beni-2.jpg" alt="Beni Varjal sentado em uma cadeira"></div>
+      <div>
+        <span class="label">Sobre</span>
+        <h2>Comecei com design, me apaixonei por copy e aprofundei na estratégia dos dois.</h2>
+        <p>Sou formado em <strong>Design Gráfico</strong> e descobri que o que mais me interessava vinha também antes do layout: o que dizer, para quem e por quê. Desde então passei por social media, copy, lançamentos, e-mail marketing e SEO.</p>
+        <p>Hoje <strong>lidero a operação de conteúdo da Pubnew</strong> e já planejei jornadas para <strong>5 mercados internacionais</strong>. Trabalho com briefing claro, número na mesa e texto que soa como conversa.</p>
+        <div class="areas"><span>Conteúdo</span><span>Copywriting</span><span>E-mail e CRM</span><span>Social media</span><span>Roteiro</span><span>Design</span><span>Performance</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====== PROJETOS ====== -->
+  <section id="projetos">
+    <div class="wrap">
+      <span class="label">Trabalhos selecionados</span>
+      <h2>Menos promessa, mais prova.</h2>
+      <div class="filters" id="filtros">
+        <button class="on" data-f="all">Todos</button>
+        <button data-f="Copy">Copy</button>
+        <button data-f="Design">Design</button>
+        <button data-f="Social Media">Social Media</button>
+        <button data-f="E-mail">E-mail</button>
+      </div>
+      <div class="projects" id="lista"></div>
+    </div>
+  </section>
+
+  <!-- ====== EXPERIÊNCIAS ====== -->
+  <section id="experiencias">
+    <div class="wrap">
+      <span class="label">Trajetória</span>
+      <h2>Por onde eu já passei.</h2>
+      <div class="timeline">
+        <div class="job">
+          <div class="when">09/2026 — ATUAL</div>
+          <h3>Líder de Conteúdo e Redação</h3>
+          <div class="where">Pubnew · começou como Redator/Copywriter</div>
+          <ul>
+            <li>Lidero a operação de conteúdo: <b>organização de demandas, distribuição de pautas e revisão editorial</b>.</li>
+            <li>Planejo, pesquiso, produzo e reviso artigos e landing pages com <b>SEO</b>.</li>
+            <li>Escrevo textos de chatbot, com fluxos automatizados e broadcasts.</li>
+            <li>Estruturei do zero a operação de <b>e-mail marketing</b> (campanhas, automações e jornadas) no Everinbox.</li>
+            <li>Criei com ChatGPT e WordPress uma solução de criação de artigos em massa: <b>um lote de 20 artigos caiu de 4h para 1h</b>, com revisão humana.</li>
+          </ul>
+        </div>
+        <div class="job">
+          <div class="when">09/2025 — 09/2026</div>
+          <h3>Analista Pleno de E-mail Marketing e Retenção</h3>
+          <div class="where">Zest Global · começou como Analista Júnior</div>
+          <ul>
+            <li>Planejei campanhas e jornadas de relacionamento para <b>cinco mercados internacionais</b>.</li>
+            <li>Copy, assuntos e pré-headers que contribuíram para o <b>maior resultado histórico de receita do mercado do Reino Unido</b>.</li>
+            <li>Automação de boas-vindas com abertura média de <b>17,3% para 49,8%</b>.</li>
+            <li>Onboarding no Beehiiv com <b>+264% de respostas</b>.</li>
+            <li>Diagnóstico de entregabilidade cruzando copy, design, higiene de lista e Google Postmaster Tools: picos de reclamação de spam <b>zerados</b>.</li>
+          </ul>
+        </div>
+        <div class="job">
+          <div class="when">09/2024 — 09/2025</div>
+          <h3>Analista de Marketing</h3>
+          <div class="where">Suzana Freire Eventos e Método SF · começou como Estagiário</div>
+          <ul>
+            <li><b>Suzana Freire Eventos (B2C):</b> comunicação para noivas e pessoas em busca de assessoria de eventos, com storytelling, bastidores e conteúdo para Instagram, WhatsApp e blog.</li>
+            <li><b>Método SF (B2B):</b> comunicação para profissionais e empresas do mercado de eventos, com copy B2B no LinkedIn, mensagens de comunidade e design de apresentação de palestra.</li>
+            <li>Nas duas frentes: <b>calendário editorial, roteiros, copy de carrosséis e legendas e edição de vídeos</b>.</li>
+            <li>Planejamento e execução da divulgação de <b>lançamentos de infoprodutos</b> e lançamentos digitais.</li>
+            <li>Conteúdos de nutrição, relacionamento e conversão de leads.</li>
+          </ul>
+        </div>
+        <div class="job small">
+          <div class="when">2022 — 2024</div>
+          <h3>Estágios em Marketing e Design</h3>
+          <div class="where">Methodus Contabilidade · FranchiseB2B · SafetyTec · Massimus C&amp;T</div>
+          <ul>
+            <li>Calendário editorial, e-mail marketing com RD Station, peças gráficas e projetos visuais.</li>
+            <li>Aprendizado e <b>implementação de metodologias ágeis</b> na rotina dos projetos.</li>
+            <li>Palestrante convidado sobre <b>Marketing 5.0 e Inovação</b> (FranchiseB2B).</li>
+          </ul>
+        </div>
+        <div class="job small">
+          <div class="when">CONCLUÍDA EM 2025</div>
+          <h3>Graduação em Design Gráfico</h3>
+          <div class="where">UNIFG</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====== FERRAMENTAS ====== -->
+  <section id="ferramentas">
+    <div class="wrap">
+      <span class="label">Ferramentas</span>
+      <h2>O que tem na minha bancada.</h2>
+      <div class="toolgroups">
+        <div class="tg"><h3>Conteúdo e SEO</h3><div class="tools">
+          <span class="tool" data-d="wordpress.org">WordPress</span>
+          <span class="tool" data-i="seo">SEO</span>
+          <span class="tool" data-d="canva.com">Canva</span>
+          <span class="tool" data-d="notion.so">Notion</span>
+          <span class="tool" data-d="clickup.com">ClickUp</span>
+          <span class="tool" data-d="chatgpt.com">ChatGPT</span>
+          <span class="tool" data-i="ia">IA generativa</span></div></div>
+        <div class="tg"><h3>Automação e CRM</h3><div class="tools">
+          <span class="tool" data-d="rdstation.com">RD Station</span>
+          <span class="tool" data-d="activecampaign.com">ActiveCampaign</span>
+          <span class="tool" data-d="klaviyo.com">Klaviyo</span>
+          <span class="tool" data-d="everinbox.com.br">Everinbox</span>
+          <span class="tool" data-d="beehiiv.com">Beehiiv</span>
+          <span class="tool" data-d="mailivery.io">Mailivery</span></div></div>
+        <div class="tg"><h3>Análise</h3><div class="tools">
+          <span class="tool" data-d="excel.cloud.microsoft">Excel</span>
+          <span class="tool" data-d="postmaster.google.com">Google Postmaster Tools</span>
+          <span class="tool" data-i="code">HTML/CSS</span></div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====== CONTATO ====== -->
+  <section id="contato">
+    <div class="wrap">
+      <span class="label">Contato</span>
+      <h2>Tem uma ideia? Vamos tirá-la do <span>rascunho.</span></h2>
+      <p>Vaga aberta, projeto novo ou um desafio de conteúdo? Entre em contato comigo pelo WhatsApp abaixo.</p>
+      <div class="links">
+        <a class="btn main" href="mailto:benivarjal@gmail.com">benivarjal@gmail.com</a>
+        <a class="btn" href="https://linkedin.com/in/benivarjal">LinkedIn</a>
+        <a class="btn" href="https://wa.me/5581998408631">WhatsApp</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>© <span id="ano"></span> Beni Varjal · Recife, Brasil</footer>
+
+<div class="modal" id="modal">
+  <button class="close" id="fechar" aria-label="Fechar">×</button>
+  <div class="box" id="conteudo"></div>
+</div>
+
+<script>
+/* =====================================================
+   SEUS PROJETOS FICAM AQUI. A ordem da lista é a ordem no site.
+   Para adicionar um, copie um bloco { ... }.
+   - titulo: explica o projeto em uma olhada. resumo: frase de apoio.
+   - tags: filtros ("Copy", "Design", "Social Media", "E-mail"). selo: etiqueta do card.
+   - Capa (escolha uma): arte:"zest" | fan:[imagens] | capa:"imagem.jpg" (pos: enquadramento). badge: texto sobre a capa.
+   - papel: seu papel (aparece no topo).
+   - blocos: o conteúdo do case, NA ORDEM em que aparece. Tipos:
+       {tipo:"lead", p:"texto curto de abertura"}
+       {tipo:"aviso", p:"aviso destacado"}
+       {tipo:"textos", itens:[{t:"Título", p:"texto" ou li:["a","b"]}]}   (1 a 3 colunas)
+       {tipo:"numeros", itens:[{v:"17,3% → 49,8%", l:"legenda"}]}
+       {tipo:"passos", itens:[{n:"01", t:"Título", d:"descrição"}]}
+       {tipo:"print", src:"imagem", legenda:"texto"}  (print ou gráfico com fundo branco)
+       {tipo:"nota", p:"observação"}
+       {tipo:"videos", titulo:"Reels", itens:[{src, poster}]}
+       {tipo:"carrossel", titulo:"Nome", slides:[imagens]}
+       {tipo:"imagens", titulo:"Título", itens:["wide:img", "img"]}
+       {tipo:"resultado", p:"frase final destacada"}
+   ===================================================== */
+const seq = (dir, n) => Array.from({length:n}, (_,i)=>`${dir}/${i+1}.jpg`);
+const seq2 = (dir, n) => Array.from({length:n}, (_,i)=>`${dir}/${String(i+1).padStart(2,'0')}.jpg`);
+const reel = i => ({src:`projetos/suzana/videos/reel-${i}.mp4`, poster:`projetos/suzana/videos/reel-${i}.jpg`});
+
+const PROJETOS = [
+  {
+    titulo: "Reduzi de 4h para 1h a criação de lotes de 20 artigos com IA",
+    tags: ["Copy"], selo: "Automação com IA · Pubnew",
+    resumo: "Encontrei o gargalo da produção em massa e criei uma solução com ChatGPT e WordPress.",
+    cor: "#8B5CF6", arte: "flow",
+    papel: "Líder de conteúdo e redação",
+    blocos: [
+      {tipo:"textos", itens:[
+        {t:"O gargalo", p:"As demandas costumam chegar em lotes: em média, 20 artigos por solicitação. Criar tudo isso levava cerca de 4 horas, e a gente precisava reduzir esse tempo sem reduzir a qualidade da entrega."},
+        {t:"A solução", p:"Configurei um chat dentro do ChatGPT, vinculado ao WordPress, que assume a criação em massa. A IA faz o trabalho repetitivo de pesquisa e criação, e o time foca no que exige critério."}
+      ]},
+      {tipo:"passos", itens:[
+        {n:"01", t:"Entrada", d:"Eu informo só o site e o tema ou produto."},
+        {n:"02", t:"Criação", d:"O chat cria tudo sozinho: na estrutura certa, com estratégia de SEO definida e imagens alinhadas à identidade visual de cada site."},
+        {n:"03", t:"Revisão", d:"O time revisa e usa o tempo ganho para pensar a estratégia do negócio e da operação."}
+      ]},
+      {tipo:"numeros", itens:[
+        {v:"4h → 1h", l:"tempo por solicitação de 20 artigos"},
+        {v:"−75%", l:"de tempo na criação em massa"},
+        {v:"≈ 20", l:"artigos por solicitação, em média"}
+      ]},
+      {tipo:"resultado", p:"A produção em massa ficou quatro vezes mais rápida, sem perder qualidade: a revisão continua humana, e o tempo ganho vai para o pensamento estratégico."}
+    ]
+  },
+  {
+    titulo: "Design de carrosséis para o Fueda Bar",
+    tags: ["Design","Social Media"], selo: "Design · Fueda Bar",
+    resumo: "Como manter a constância visual em uma marca de identidade forte e disruptiva.",
+    cor: "#E8452A",
+    fan: ["projetos/fueda/horoscopo/2.jpg","projetos/fueda/mito-verdade/1.jpg","projetos/fueda/halloween/1.jpg"],
+    badge: "4 carrosséis · 24 lâminas",
+    papel: "Design das publicações",
+    blocos: [
+      {tipo:"carrossel", titulo:"Horóscopo Fueda 2027", slides: seq("projetos/fueda/horoscopo",5)},
+      {tipo:"textos", itens:[
+        {t:"O desafio", p:"O Fueda tem uma identidade ousada, bem-humorada e disruptiva. O desafio era manter a constância visual em pautas muito diferentes (horóscopo, vermutes, mitos e verdades, Halloween) sem diluir uma marca que se reconhece de longe."},
+        {t:"A solução", p:"Um sistema visual aplicado a cada série: a mesma paleta de laranja-vermelho, azul-marinho e creme, ilustrações em traço, tipografia grande e o logo sempre no mesmo lugar. Cada formato de conteúdo ganhou uma estrutura própria, e a marca continuou sendo a protagonista."}
+      ]},
+      {tipo:"carrossel", titulo:"A personalidade de cada vermute", slides: seq("projetos/fueda/vermute",7)},
+      {tipo:"textos", itens:[
+        {t:"O resultado", p:"Quatro séries com assuntos diferentes que se leem como Fueda em um segundo de rolagem. O feed ganha ritmo e repertório, e a marca mantém o tom provocador em todos os formatos."}
+      ]},
+      {tipo:"carrossel", titulo:"Mito ou verdade?", slides: seq("projetos/fueda/mito-verdade",5)},
+      {tipo:"carrossel", titulo:"Qual bruxa você é no Fueda? (Halloween)", slides: seq("projetos/fueda/halloween",7)}
+    ]
+  },
+  {
+    titulo: "Conteúdo para noivas: Reels, bastidores e histórias reais",
+    tags: ["Social Media","Copy"], selo: "B2C · Suzana Freire Eventos",
+    resumo: "Calendário editorial, roteiros, copy e edição para quem quer casar e contratar assessoria.",
+    cor: "#E9B9C6",
+    fan: ["projetos/suzana/danni/02.jpg","projetos/suzana/danni/04.jpg","projetos/suzana/danni/06.jpg"],
+    badge: "Exemplos: Reels + carrossel",
+    papel: "Calendário editorial, roteiros, copy de carrosséis e legendas, edição de vídeos e muito mais",
+    blocos: [
+      {tipo:"lead", p:"Na frente B2C da Suzana Freire Eventos, a comunicação fala com noivas e pessoas em busca de assessoria de eventos. Fui responsável pelo calendário editorial, pelos roteiros, pela copy de carrosséis e legendas e por vários outros conteúdos."},
+      {tipo:"aviso", p:"Os conteúdos abaixo são exemplos do que criei para a marca. Não são todos."},
+      {tipo:"videos", titulo:"Reels (roteiro e edição)", itens:[2,4,5].map(reel)},
+      {tipo:"carrossel", titulo:"Carrossel: Danni e Walter, a história depois do casamento", slides: seq2("projetos/suzana/danni",15)},
+      {tipo:"imagens", titulo:"Bastidores", itens:["projetos/suzana/bastidores/1.jpg","projetos/suzana/bastidores/2.jpg"]},
+      {tipo:"textos", itens:[
+        {t:"Minha atuação", li:["Calendário editorial de Instagram e outros canais.","Roteiros e edição de Reels que respondem a dúvidas reais das noivas.","Copy de carrosséis e legendas, incluindo storytelling de clientes.","Conteúdos de bastidores e muitas outras entregas."]},
+        {t:"O resultado", p:"Conteúdo que mostra, com histórias reais, que a assessoria acompanha o cliente muito além do dia do evento: a história não termina na festa."}
+      ]}
+    ]
+  },
+  {
+    titulo: "Automação de boas-vindas: abertura de 17,3% para 49,8%",
+    tags: ["E-mail"], selo: "E-mail e CRM · Zest Global",
+    resumo: "Três ajustes na primeira impressão do e-mail: assunto, pre-header e remetente.",
+    cor: "#DFFF5E", arte: "zest",
+    papel: "Analista de e-mail marketing e retenção",
+    blocos: [
+      {tipo:"textos", itens:[
+        {t:"Contexto", p:"A automação de boas-vindas (4 e-mails) apresentava taxa média de abertura de 17,3% ao longo de várias semanas de dados. Era muito abaixo do potencial da base, já que eram leads recém-captados e ainda “quentes”."},
+        {t:"Estratégia", p:"Apliquei três ajustes simultâneos para aumentar a relevância percebida do e-mail já na caixa de entrada, antes mesmo da abertura:", li:["Tag de personalização no assunto (nome do lead).","Pre-header complementando o assunto, em formato de pergunta.","Padronização do From name para reforçar o reconhecimento da marca a cada envio."]}
+      ]},
+      {tipo:"print", src:"projetos/zest/boas-vindas-assunto.jpg", legenda:"Execução: assunto personalizado, pre-header em pergunta e remetente padronizado."},
+      {tipo:"numeros", itens:[{v:"17,3% → 49,8%", l:"taxa média de abertura da automação"}]},
+      {tipo:"nota", p:"As mudanças foram aplicadas em conjunto, sem teste isolado. O resultado reflete o efeito combinado das três otimizações, não de uma variável só."},
+      {tipo:"textos", itens:[
+        {t:"Aprendizado", p:"Pequenos ajustes de “primeira impressão” (assunto, pre-header e remetente) têm efeito cumulativo forte em e-mails de automação, em que o lead ainda não tem familiaridade com a marca. Vale tratar os três como uma unidade, não isoladamente."}
+      ]}
+    ]
+  },
+  {
+    titulo: "Reclamações de spam zeradas: diagnóstico de entregabilidade",
+    tags: ["E-mail"], selo: "E-mail e CRM · Zest Global",
+    resumo: "Reputação de domínio boa, entregabilidade ruim: achei a causa no comportamento do leitor.",
+    cor: "#18202A", arte: "spam",
+    papel: "Analista de e-mail marketing e retenção",
+    blocos: [
+      {tipo:"textos", itens:[
+        {t:"Contexto", p:"A operação enfrentava um período de baixa entregabilidade mesmo com reputação de domínio média/alta. Isso era um sinal de que o problema não estava na infraestrutura, e sim no comportamento do destinatário diante do conteúdo recebido."},
+        {t:"Diagnóstico", p:"Investiguei copy, design e higiene de lista em conjunto, cruzando esses fatores com dados do Google Postmaster Tools. Isso revelou picos recorrentes de reclamação de spam, concentrados em padrões específicos de conteúdo e de apresentação dos e-mails."}
+      ]},
+      {tipo:"textos", itens:[
+        {t:"Ações", li:["Alinhamento entre o CTA e a expectativa criada no e-mail e o conteúdo real da página de destino.","Remoção de logos de empresas dos e-mails, evitando a impressão de vínculo direto com a empresa citada.","Eliminação de copies com viés de clickbait.","Monitoramento contínuo com Mailivery, para identificar palavras e termos de risco de spam."]}
+      ]},
+      {tipo:"print", src:"projetos/zest/spam-postmaster.jpg", legenda:"Porcentagem de e-mails denunciados como spam pelos usuários, no Google Postmaster Tools. As linhas amarela e vermelha marcam 0,1% e 0,3%."},
+      {tipo:"numeros", itens:[{v:"~2,3% → 0%", l:"do maior pico de reclamações de spam à taxa após as ações"}]},
+      {tipo:"nota", p:"Após a implementação, os picos de reclamação de spam foram a zero. Como as ações foram aplicadas em conjunto, o resultado reflete o efeito combinado da correção, não o de uma ação isolada."},
+      {tipo:"textos", itens:[
+        {t:"Aprendizado", p:"Reputação de domínio alta não garante boa entregabilidade se o conteúdo gera reclamação ativa do destinatário. Cruzar métricas de entregabilidade com decisões de copy e design é essencial para diagnosticar a causa raiz, e não apenas reagir ao sintoma."}
+      ]}
+    ]
+  },
+  {
+    titulo: "Captação para a Imersão SF: conteúdo para assessores de eventos",
+    tags: ["Social Media","Copy","Design"], selo: "B2B · Método SF",
+    resumo: "Carrossel e Reels que levam profissionais da dor ao convite.",
+    cor: "#C9A24A",
+    fan: ["projetos/metodo-sf/carrossel/1.jpg","projetos/metodo-sf/carrossel/3.jpg","projetos/metodo-sf/carrossel/7.jpg"],
+    badge: "Exemplos: carrossel + Reels",
+    papel: "Calendário editorial, roteiros, copy de carrosséis e legendas, design e edição de vídeos",
+    blocos: [
+      {tipo:"lead", p:"O Método SF é a frente B2B da Suzana Freire Eventos: fala com assessores e empresas do mercado de eventos, e o objetivo era levar esse público à Imersão SF (07/10, às 19h). Aqui meu papel foi o mesmo da frente B2C: calendário editorial, roteiros, copy, design e edição."},
+      {tipo:"aviso", p:"Os conteúdos abaixo são exemplos do que criei para o Método SF. Não são todos."},
+      {tipo:"carrossel", titulo:"Carrossel: processos bem estruturados → Imersão SF", slides: seq("projetos/metodo-sf/carrossel",7)},
+      {tipo:"videos", titulo:"Reels (roteiro e edição)", itens:[1,3].map(reel)},
+      {tipo:"textos", itens:[
+        {t:"A solução", p:"O carrossel tem quatro movimentos: a dor (eventos sem processo), a tese (um casamento perfeito vai além do tecnicamente perfeito), a prova social (depoimento real dos noivos) e o convite, com uma palavra-chave para comentar (#MÉTODOSF). Os Reels reforçam as mesmas ideias em vídeo."},
+        {t:"Por que funciona", p:"O público é convencido pelo que vive na rotina, e não por promessa genérica. E o comentário com palavra-chave é uma ação simples, que ainda mede o interesse real."}
+      ]}
+    ]
+  },
+  {
+    titulo: "Comunidade no WhatsApp que quase triplicou as vendas do lançamento",
+    tags: ["Copy"], selo: "B2B · Método SF",
+    resumo: "Mensagens em 3 passos para aquecer o público da Imersão SF antes do convite.",
+    cor: "#18202A", arte: "chat",
+    papel: "Copy das mensagens",
+    blocos: [
+      {tipo:"aviso", p:"Exemplos reais de mensagens enviadas à comunidade, em ordem de funil: conteúdo, convite e urgência. Não são todas."},
+      {tipo:"mensagens", itens:[
+        {tab:"1 · Conteúdo", tag:"Conteúdo · bastidores do casamento", txt:`Genteee, vocês sabem a **exposição midiática** que foi esse casamento, né?!
+
+Além dos noivos, tinham vários convidados com milhões de seguidores, como Tatá, Cocielo, Sasha, Gkay, Maísa, entre outros... Então, imaginem a responsabilidade que foi a organização e a execução desse dia…
+
+Tinham câmeras e celulares por todos os lados, por isso não existia espaço para erros…
+
+**Você estaria pronta para assumir um evento desse porte? ⚜️**
+
+Pensando em tudo o que organizamos nesses últimos meses, trouxemos os insights mais importantes desse dia para vocês: 💡
+
+**⚜️ Tivemos o cuidado de selecionar as imagens prévias que seriam divulgadas nas mídias**, por isso antecipamos as fotos protocolares do casamento, então ao invés de fazer depois da cerimônia, fizemos antes, assim conseguimos ter o máximo de controle sobre o que seria replicado nas mídias, não deixando à mercê das fotos postadas pelos convidados.
+
+__Como aplicar esse insight com os seus noivos (que não tem exposição midiática): 👇🏻__
+
+Se o seu casal de noivos optar por fazer o first look, antes da cerimônia, essa estratégia de antecipar as fotos protocolares é aplicável para que os noivos possam entrar mais rápido na festa, não tendo aquele tempo pós cerimônia em que os convidados aguardam demais os dois entrarem na pista para a primeira dança. (é uma opção interessante que vocês podem sugerir)
+
+**⚜️ Tornamos os imprevistos algo que fizesse parte da festa** - Todo mundo viu que o Rangel quebrou o pé dias antes do casamento, passando até por cirurgia, né?! Isso gerou uma preocupação em como conduziríamos a cerimônia e a festa sem ter a certeza de quanto tempo o noivo conseguiria ficar de pé.
+
+__Estratégias que aplicamos: 👇🏻__
+
+Organizamos a cerimônia para que eles ficassem a maior parte do tempo sentados, e se levantassem apenas nos momentos mais importantes como por exemplo: troca de alianças, votos, benção, reza da mãe e a saída dos noivos.
+
+Além do grande astral da festa ter sido a entrada dos noivos com uma motinha elétrica com placa personalizada e latinhas de recém casados, os noivos assumiram a condição limitada de locomoção fazendo desse momento algo inédito e inesquecível - aí que entra o nosso lema: somos obcecados pelos detalhes justamente para irmos além do tecnicamente perfeito.
+
+**Querem mais conteúdos como esses por aqui? 👇🏻**
+---
+**QUEREM MAIS CONTEÚDOS COMO ESSES POR AQUI? ⚜️**
+
+☐ **SIMMMM**
+☐ **NÃO**`},
+        {tab:"2 · Conteúdo", tag:"Conteúdo · 3 segredos", txt:`Boa tardeeee! 👋🏻
+
+Eu vim aqui hoje para contar **3 segredos** de como você pode transformar a sua assessoria e fazer ela crescer ainda mais em 2025. 🚀
+
+Olha só essas dicas que eu tenho para vocês. 👇🏻
+
+**1️⃣ Primeiro: pare de pensar somente pelo OPERACIONAL.**
+
+• O dia a dia de uma assessora é muitoooo corrido e vocês devem saber disso haha. Responder mensagens, lidar com imprevistos, acompanhar reuniões, e por aí vai.
+
+• Tudo parece urgente e importante, e você acaba sem tempo para pensar estrategicamente no crescimento do seu negócio. Para mudar isso, você precisa criar um método que tire você do operacional e permita que seu foco esteja no que realmente importa.
+
+**2️⃣ Segundo: Networking é muuuito necessário!**
+
+• Sua presença online é como uma vitrine de loja. Ter redes sociais atualizadas com as fotos mais bonitas dos seus últimos eventos não só atrai potenciais clientes, mas também comunica quem você é e o que sua marca representa.
+
+• Cuide do visual do feed, mantendo um estilo alinhado ao que você entrega.
+
+• Compartilhe bastidores, depoimentos e conteúdos informativos que mostram seu valor no mercado.
+
+• Use stories e reels para criar proximidade, mostrando que você é acessível e confiável.
+
+**3️⃣ Terceiro e mais importante**
+
+Estamos compartilhando estratégias exclusivas também nas nossas lives que acontecem toda quarta-feira no instagram @metodosf_, inclusive olha só essa live que postamos e fala exatamente sobre o que eu tô comentando aqui, mas muito mais explicado.
+
+Corre lá para assistir e me conta: **qual dessas estratégias você vai começar a aplicar hoje?** 💬
+
+[link]`},
+        {tab:"3 · Conteúdo", tag:"Conteúdo · primeira reunião", txt:`Assessora, me conta aqui: **você está conduzindo bem a primeira reunião com os noivos?** 💍
+
+A primeira reunião é um dos momentos mais importantes da assessoria de casamentos, mas também é onde muitos detalhes acabam se perdendo. Você já se pegou saindo de uma reunião sem saber exatamente o que o casal quer?
+
+Aqui estão **três perguntas-chave** que você precisa fazer: 👇🏻
+
+1. Qual é o maior sonho de vocês para esse casamento?
+2. Quais experiências vocês NÃO gostariam de ter?
+3. Quais são as três prioridades para o grande dia?
+
+Ao anotar essas respostas, você já tem uma base clara para começar a planejar algo incrível. ✨
+
+Quer aprender mais sobre como estruturar suas reuniões e ter um método que realmente funcione? A Imersão SF vai te mostrar o caminho!
+
+No dia 28 de janeiro, às 19h, vamos realizar a Imersão SF, uma aula online e ao vivo. Garanta a sua vaga no link abaixo, e lembre-se: as vagas são limitadas.
+
+**Sua vaga está aqui** 👇🏻
+
+[link]`},
+        {tab:"4 · Convite", tag:"Convite · volta à rotina", txt:`Você sente que, muitas vezes, está presa no operacional da sua assessoria? Planejando cada detalhe, resolvendo problemas, respondendo clientes, organizando fornecedores...
+
+Não me entenda mal, isso é essencial, mas será que **você tem conseguido espaço para pensar no crescimento da sua empresa?** 🤔
+
+Em 2025, uma das melhores formas de se destacar no mercado é aprender a otimizar processos e delegar tarefas à equipe. Isso não significa perder o controle, mas sim criar um fluxo de trabalho onde cada pessoa sabe o que fazer, enquanto você consegue focar em estratégias para escalar sua assessoria.
+
+Aqui na SFE, entendemos isso na prática. Quando criamos o MétodoSF, nossa maior meta foi sair do caos do dia a dia e construir uma estrutura eficiente. Hoje, trabalhamos com uma equipe alinhada, entregamos eventos impecáveis e ainda temos tempo para inovar nos nossos serviços. E sabe o que é mais incrível? **Você pode fazer isso também.** 💛
+
+Na ImersãoSF, nós te mostramos como implementar processos que fazem a sua empresa rodar com clareza, como delegar sem perder a qualidade e como sair do operacional para focar no que realmente importa: crescer.
+
+Essa transformação não acontece da noite para o dia, mas quando você tem um método, tudo fica mais fácil.
+
+Quer dar esse próximo passo? As vagas estão abertas e estamos prontos para te ajudar a transformar a sua assessoria em 2025.
+
+**Clique no link para saber mais e garantir sua vaga** 👇🏻
+
+[link]`},
+        {tab:"5 · Convite", tag:"Convite · o dia do gerador", txt:`**Faltou energia no dia do casamento e o gerador ainda não chegou.** 🔌
+
+Vocês já passaram pela situação de ter um fornecedor de última hora que falhou no grande dia e você precisou correr contra o tempo para resolver o problema?
+
+No mercado de eventos, imprevistos podem surgir a qualquer momento, mas é seu papel identificar os problemas e solucioná-los da melhor forma, e o mais rápido possível.
+
+A verdade é que já passamos por muitas situações difíceis, por não termos esse processo bem definido. E foi aí que entrou o MétodoSF. Criado por nós, ele vai além da simples organização. Ele estrutura processos e otimiza a gestão do evento, garantindo que cada detalhe seja monitorado com eficiência.
+
+Implementando o MétodoSF, conseguimos identificar e resolver possíveis falhas de fornecedores antes que elas se tornem de fato um problema, proporcionando maior controle e agilidade no dia do evento.
+
+Para isso, nós precisamos aprender a delegar atividades de forma eficiente (que não é uma tarefa tão simples quando não se tem estrutura), garantindo que a equipe saiba exatamente o que fazer, enquanto nos concentramos no que realmente importa: a experiência dos nossos #NoivosSF.
+
+Depois dessa grande virada de chave, conseguimos assumir de uma vez por todas os nossos papéis como líderes e gestores, saindo do 100% operacional.
+
+Indo para o quesito dos fornecedores, nós conseguimos:
+
+• Evitar grande parte das possíveis falhas;
+• Identificar falhas de fornecedores antes que se tornem um problema de verdade;
+• Resolver tudo rapidamente, sem perder a qualidade do serviço.
+
+Ao aplicarem o MétodoSF, nossas mentoradas conseguiram finalmente oferecer uma assessoria mais dedicada, atenta e ágil, permitindo que os noivos se preocupem apenas em curtir o grande dia ao máximo.
+
+Isso melhorou a qualidade da entrega delas, além de conseguirem voltar a respirar e "ter vida".
+
+Agora dá só uma olhada nos depoimentos que recebemos dos nossos clientes (tudo graças ao MétodoSF) 👇🏻
+
+[prints de feedback positivo]
+
+Se você já se identificou com essa situação e está cansada de viver apagando incêndios na sua assessoria e nos seus eventos, queremos te fazer um convite especial: **vem para a ImersãoSF!** 🎯
+
+Lá iremos compartilhar tudo sobre o MétodoSF, que nos deu controle total sobre cada evento, seja organizando 1 ou 10 casamentos ao mesmo tempo.
+
+📅 A ImersãoSF vai rolar no dia 28/01, às 19h, de forma 100% online.
+
+E a melhor parte?
+
+**Sua vaga já está disponível aqui** 👇🏻
+
+[link]`},
+        {tab:"6 · Urgência", tag:"Urgência · véspera", txt:`**Falta 1 dia para você conseguir voltar a respirar!** ⏰
+
+Amanhã, na nossa ImersãoSF, vamos te mostrar que é possível SIM, sair do simples operacional, escalar a sua assessoria e voltar a ter tempo de qualidade com as pessoas que você ama.
+
+Para quem não garantiu a sua vaga, ainda dá tempo!
+
+**A transformação da sua assessoria está aqui** 👇🏻
+
+[link]`},
+        {tab:"7 · Aula", tag:"Convite · aula gratuita", txt:`Você que se reconhece como assessora, preciso te dizer que **você é empresária.** 👩🏻‍💼
+
+Mas será que a sua mentalidade também é?
+
+Vocês amam conteúdo gratuito, mas quando recebem não usufruem 100% dele - estamos de olhoooo em vcs hein 👀
+
+Essa aula é necessária para que vocês possam aprender sem ser tarde demais.
+
+Nela falamos sobre as **3 Lições que empresárias do mercado de eventos demoram demais para aprender.** 🎓
+
+Vamos compartilhar o link aqui 👇🏻
+
+[link]
+
+Conta pra gente nos comentários o que acharam dessa aula.`}
+      ]},
+      {tipo:"textos", itens:[
+        {t:"Contexto", p:"O Método SF mantinha uma comunidade no WhatsApp para profissionais do mercado de eventos, alimentada diretamente por tráfego pago. Para esse público, a conversa precisa vir antes da venda: era preciso manter o relacionamento ativo e preparar as pessoas para a Imersão SF."},
+        {t:"A solução", p:"Criei uma linha de comunicação em três passos, que mistura identificação de dificuldades, conteúdo educativo, enquetes e convites, e leva o público da conversa ao convite sem forçar a venda."}
+      ]},
+      {tipo:"passos", itens:[
+        {n:"01", t:"Escuta", d:"Enquetes e perguntas para identificar as dúvidas e as dores do público."},
+        {n:"02", t:"Conteúdo", d:"Ideias úteis à rotina profissional, para gerar valor antes de pedir qualquer coisa."},
+        {n:"03", t:"Convite", d:"A Imersão SF apresentada dentro da conversa, como continuação natural."}
+      ]},
+      {tipo:"numeros", itens:[{v:"≈ 3x", l:"mais vendas no lançamento, em relação ao lançamento anterior"}]},
+      {tipo:"resultado", p:"Com a comunidade aquecida, o lançamento quase triplicou o número de vendas em relação ao lançamento anterior."}
+    ]
+  },
+  {
+    titulo: "Design de palestra: 40 telas para o Método SF",
+    tags: ["Design"], selo: "B2B · Método SF",
+    resumo: "“Elegância Além da Estética”, organizada em uma linguagem visual única.",
+    cor: "#C9C3B4",
+    capa: "projetos/metodo-sf/1.jpg",
+    papel: "Design da apresentação",
+    blocos: [
+      {tipo:"textos", itens:[
+        {t:"O desafio", p:"Transformar uma palestra inteira, voltada a profissionais e empresas do mercado de eventos, em uma apresentação com linguagem visual consistente do início ao fim."},
+        {t:"A solução", p:"Um sistema com fotografia em preto e branco, tipografia grande como âncora de cada tema (“ALÉM”, “PILARES”, “PREMIUM”) e destaques de cor pontuais, repetido ao longo de cerca de 40 telas para o público acompanhar o raciocínio sem se perder."}
+      ]},
+      {tipo:"imagens", titulo:"Telas da apresentação", itens: seq("projetos/metodo-sf",4)}
+    ]
+  },
+  {
+    titulo: "Identidade visual completa para uma psicóloga",
+    tags: ["Design"], selo: "Identidade visual · Thayná Lima",
+    resumo: "Do símbolo às aplicações: uma marca que transmite cuidado e transformação.",
+    cor: "#5E7F6E",
+    capa: "projetos/thayna/1.jpg", pos: "28% 50%",
+    papel: "Criação da identidade visual",
+    blocos: [
+      {tipo:"textos", itens:[
+        {t:"O desafio", p:"Thayná Lima é uma psicóloga jovem, focada em atendimentos clínicos, guiada por ética, respeito, criatividade e qualidade. O desafio foi traduzir esses valores em uma identidade que transmita confiança, credibilidade, segurança, zelo e cuidado."},
+        {t:"A solução", p:"Um símbolo que reúne o Ψ da psicologia, o T da inicial, um coração (zelo) e uma borboleta (transformação). A paleta vem do verde (equilíbrio), do bege (acolhimento) e da terracota (humanização), com uma serifa elegante (Ethereal Thin) e uma sem serifa moderna (Louis George Cafe)."}
+      ]},
+      {tipo:"imagens", titulo:"O projeto", itens:[1,2,3,4].map(i=>`wide:projetos/thayna/${i}.jpg`)},
+      {tipo:"resultado", p:"Uma identidade minimalista e elegante, que traduz de forma sensível e profissional o cuidado, a ética e a possibilidade de transformação presentes na atuação de Thayná."}
+    ]
+  },
+  {
+    titulo: "Peças de divulgação da turnê Irmãos",
+    tags: ["Design"], selo: "Design promocional · Show",
+    resumo: "Artes em vários formatos, a partir da identidade visual do evento.",
+    cor: "#F0A93A",
+    capa: "projetos/irmaos/1.jpg",
+    papel: "Design das peças",
+    blocos: [
+      {tipo:"textos", itens:[
+        {t:"O trabalho", p:"Peças promocionais para a turnê Irmãos, criadas a partir da identidade visual do evento. O desafio foi adaptar a mesma comunicação para diferentes formatos de divulgação, como contagem regressiva e enquetes com o público."}
+      ]},
+      {tipo:"imagens", titulo:"As peças", itens:["wide:projetos/irmaos/1.jpg","projetos/irmaos/2.jpg","projetos/irmaos/3.jpg"]}
+    ]
+  }
+];
+
+/* Capas desenhadas (para projetos sem imagem) */
+const ARTES = {
+  zest: `<div class="art zest"><span class="chip">E-mail · boas-vindas</span>
+    <div><div class="big">49,8%</div><small>taxa média de abertura</small></div>
+    <div class="bars"><div><em>antes</em><span style="width:35%"></span><i>17,3%</i></div><div class="on"><em>depois</em><span style="width:100%"></span><i>49,8%</i></div></div></div>`,
+  flow: `<div class="art flow"><span class="chip">Automação de processo · IA</span>
+    <div class="steps"><div class="st bad"><small>gargalo</small><b>4h</b><em>20 artigos</em></div><span class="arr">→</span>
+    <div class="st ia"><small>solução</small><b>IA</b><em>ChatGPT + WP</em></div><span class="arr">→</span>
+    <div class="st ok"><small>resultado</small><b>1h</b><em>20 artigos</em></div></div></div>`,
+  spam: `<div class="art spam"><span class="chip">Entregabilidade · Postmaster</span>
+    <svg viewBox="0 0 200 64" preserveAspectRatio="none"><line x1="0" y1="52" x2="200" y2="52" stroke="#E8452A" stroke-width="1" stroke-dasharray="3 3"/>
+    <polyline fill="none" stroke="#DFFF5E" stroke-width="1.8" stroke-linejoin="round" points="0,34 6,60 10,60 14,38 18,52 22,60 28,6 32,60 40,60 46,44 50,60 56,60 60,24 66,60 70,60 74,48 78,60 86,54 90,38 94,60 98,60 104,20 110,60 120,60 130,44 136,60 200,60"/></svg>
+    <div><div class="big">→ 0%</div><small>reclamações de spam</small></div></div>`,
+  chat: `<div class="art chat"><span class="chip">Comunidade no WhatsApp · B2B</span>
+    <div class="bub b1"><b>01</b> Escuta</div><div class="bub b2"><b>02</b> Conteúdo</div><div class="bub b3"><b>03</b> Convite</div></div>`
+};
+
+const lista = document.getElementById('lista');
+const modal = document.getElementById('modal');
+const conteudo = document.getElementById('conteudo');
+const esc = t => {const d=document.createElement('div');d.textContent=t;return d.innerHTML};
+
+PROJETOS.forEach(p => {
+  const b = document.createElement('button');
+  b.className = 'proj'; b.dataset.t = p.tags.join('|');
+  const badge = p.badge ? `<span class="badge">${esc(p.badge)}</span>` : '';
+  let thumb;
+  if (p.fan) {
+    thumb = `<div class="thumb fan" style="background:${p.cor}">${p.fan.map((x,i)=>`<img class="f${i}" loading="lazy" src="${esc(x)}" alt="">`).join('')}${badge}</div>`;
+  } else if (p.arte) {
+    thumb = `<div class="thumb artw" style="background:${p.cor}">${ARTES[p.arte]}</div>`;
+  } else {
+    thumb = `<div class="thumb img" style="background:${p.cor}"><img loading="lazy" src="${esc(p.capa)}" alt="${esc(p.titulo)}"${p.pos?` style="object-position:${p.pos}"`:''}>${badge}</div>`;
+  }
+  b.innerHTML = `${thumb}<div class="info"><div class="cat">${esc(p.selo)}</div><h3>${esc(p.titulo)}</h3><p>${esc(p.resumo)}</p></div>`;
+  b.onclick = () => abrir(p);
+  lista.appendChild(b);
+});
+
+function carrossel(c){
+  const n = c.slides.length;
+  return `<div class="car"><div class="car-t">${esc(c.titulo)}</div>
+    <div class="car-w"><div class="track">${c.slides.map(s=>`<img src="${esc(s)}" alt="" loading="lazy">`).join('')}</div>
+    <button class="nav prev" aria-label="Anterior">‹</button><button class="nav next" aria-label="Próxima">›</button></div>
+    <div class="dots"><span class="cnt">1 / ${n}</span>${c.slides.map((_,i)=>`<i${i?'':' class="on"'}></i>`).join('')}</div></div>`;
+}
+function ativarCarrosseis(){
+  conteudo.querySelectorAll('.car').forEach(car => {
+    const tr = car.querySelector('.track'), dots = car.querySelectorAll('.dots i'), cnt = car.querySelector('.cnt');
+    const w = () => tr.clientWidth;
+    car.querySelector('.prev').onclick = () => tr.scrollBy({left:-w(),behavior:'smooth'});
+    car.querySelector('.next').onclick = () => tr.scrollBy({left:w(),behavior:'smooth'});
+    tr.addEventListener('scroll', () => {
+      const i = Math.round(tr.scrollLeft / w());
+      dots.forEach((d,k)=>d.classList.toggle('on',k===i)); cnt.textContent = `${i+1} / ${dots.length}`;
+    });
+  });
+}
+
+function fmt(t){
+  return esc(t).replace(/\*\*(.+?)\*\*/g,'<b>$1</b>').replace(/__(.+?)__/g,'<i>$1</i>').replace(/\[(link|prints de feedback positivo)\]/g,'<span class="lnk">$1</span>').split(/\n{2,}/).map(p=>`<p>${p.replace(/\n/g,'<br>')}</p>`).join('');
+}
+document.addEventListener('click',e=>{
+  const b=e.target.closest('.wa-tabs button'); if(!b) return;
+  const wa=b.closest('.wa'); wa.querySelectorAll('.wa-tabs button').forEach(x=>x.classList.toggle('on',x===b));
+  wa.querySelectorAll('.wa-msg').forEach((m,i)=>m.hidden=(i!=b.dataset.i));
+  wa.querySelector('.wa-body').scrollTop=0;
+});
+
+function bloco(b){
+  switch(b.tipo){
+    case 'lead': return `<p class="lead">${esc(b.p)}</p>`;
+    case 'aviso': return `<div class="aviso">${esc(b.p)}</div>`;
+    case 'nota': return `<p class="nota">${esc(b.p)}</p>`;
+    case 'textos': return `<div class="secs n${b.itens.length}">${b.itens.map(s=>`<div class="sec"><h4>${esc(s.t)}</h4>${s.p?`<p>${esc(s.p)}</p>`:''}${s.li?`<ul>${s.li.map(x=>`<li>${esc(x)}</li>`).join('')}</ul>`:''}</div>`).join('')}</div>`;
+    case 'numeros': return `<div class="nums">${b.itens.map(n=>`<div><b>${esc(n.v)}</b><small>${esc(n.l)}</small></div>`).join('')}</div>`;
+    case 'passos': return `<div class="passos">${b.itens.map(s=>`<div><span>${esc(s.n)}</span><h5>${esc(s.t)}</h5><p>${esc(s.d)}</p></div>`).join('')}</div>`;
+    case 'print': return `<figure class="fig"><img src="${esc(b.src)}" alt="${esc(b.legenda||'')}" loading="lazy">${b.legenda?`<figcaption>${esc(b.legenda)}</figcaption>`:''}</figure>`;
+    case 'videos': return `<div class="sub">${esc(b.titulo)}</div><div class="vids">${b.itens.map(v=>`<video src="${esc(v.src)}" ${v.poster?`poster="${esc(v.poster)}" `:''}controls playsinline preload="none"></video>`).join('')}</div>`;
+    case 'carrossel': return carrossel(b);
+    case 'imagens': return `${b.titulo?`<div class="sub">${esc(b.titulo)}</div>`:''}<div class="gal">${b.itens.map(s=>{const w=s.startsWith('wide:');const src=w?s.slice(5):s;return `<img ${w?'class="wide" ':''}src="${esc(src)}" alt="" loading="lazy">`}).join('')}</div>`;
+    case 'mensagens': return `<div class="wa"><div class="wa-top"><i>C</i><div><b>Comunidade SF</b><small>mensagens enviadas ao grupo</small></div></div><div class="wa-tabs">${b.itens.map((m,i)=>`<button type="button" data-i="${i}"${i?'':' class="on"'}>${esc(m.tab)}</button>`).join('')}</div><div class="wa-body">${b.itens.map((m,i)=>`<div class="wa-msg"${i?' hidden':''}><div class="wa-tag">${esc(m.tag)}</div>${m.txt.split('\n---\n').map(t=>`<div class="bub">${fmt(t)}<span class="hora">Suzana</span></div>`).join('')}</div>`).join('')}</div></div>`;
+    case 'resultado': return `<div class="res"><b>Resultado.</b> ${esc(b.p)}</div>`;
+  }
+  return '';
+}
+
+function abrir(p){
+  const papel = p.papel ? `<div class="papel"><b>Meu papel:</b> ${esc(p.papel)}</div>` : '';
+  conteudo.innerHTML = `<div class="meta">${esc(p.selo)}</div><h2>${esc(p.titulo)}</h2>${papel}${p.blocos.map(bloco).join('')}`;
+  ativarCarrosseis();
+  modal.classList.add('open'); modal.scrollTop = 0; document.body.style.overflow='hidden';
+}
+function fechar(){modal.querySelectorAll('video').forEach(v=>v.pause());modal.classList.remove('open');document.body.style.overflow=''}
+document.getElementById('fechar').onclick = fechar;
+document.addEventListener('keydown', e => e.key==='Escape' && fechar());
+modal.addEventListener('click', e => e.target===modal && fechar());
+
+const botoes = document.querySelectorAll('#filtros button');
+function filtrar(f){
+  botoes.forEach(x => x.classList.toggle('on', x.dataset.f===f));
+  document.querySelectorAll('.proj').forEach(c => c.style.display = (f==='all' || c.dataset.t.split('|').includes(f)) ? '' : 'none');
+}
+botoes.forEach(b => b.onclick = () => filtrar(b.dataset.f));
+document.querySelectorAll('[data-go]').forEach(a => a.addEventListener('click', () => filtrar(a.dataset.go)));
+document.getElementById('ano').textContent = new Date().getFullYear();
+
+/* Ícones das ferramentas: logo oficial (favicon do site da ferramenta) ou ícone genérico */
+const GENERICOS = {
+  seo: '<svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l5 5"/></svg>',
+  ia: '<svg viewBox="0 0 24 24"><path d="M12 3l1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8z"/><path d="M19 15l.7 2 2 .7-2 .7-.7 2-.7-2-2-.7 2-.7z"/></svg>',
+  code: '<svg viewBox="0 0 24 24"><path d="M8 7l-5 5 5 5M16 7l5 5-5 5M14 4l-4 16"/></svg>'
+};
+document.querySelectorAll('.tool').forEach(t => {
+  const nome = t.textContent.trim();
+  const ic = document.createElement('span'); ic.className = 'ic';
+  const mono = () => { ic.className = 'ic mono'; ic.textContent = nome[0]; };
+  if (t.dataset.i) { ic.innerHTML = GENERICOS[t.dataset.i]; }
+  else {
+    const im = new Image(); im.alt = ''; im.loading = 'lazy';
+    im.src = 'https://www.google.com/s2/favicons?domain=' + t.dataset.d + '&sz=64';
+    im.onerror = () => { im.remove(); mono(); };
+    ic.appendChild(im);
+  }
+  t.prepend(ic);
+});
+</script>
+</body>
+</html>
