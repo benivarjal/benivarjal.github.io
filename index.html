@@ -514,7 +514,7 @@
    ===================================================== */
 const seq = (dir, n) => Array.from({length:n}, (_,i)=>`${dir}/${i+1}.jpg`);
 const seq2 = (dir, n) => Array.from({length:n}, (_,i)=>`${dir}/${String(i+1).padStart(2,'0')}.jpg`);
-const reel = i => ({src:`projetos/suzana/videos/reel-${i}.mp4`, poster:`projetos/suzana/videos/reel-${i}.jpg`});
+const reel = i => ({src:`reel-${i}.mp4`, poster:`reel-${i}.jpg`});
 
 const PROJETOS = [
   {
@@ -546,21 +546,21 @@ const PROJETOS = [
     tags: ["Design","Social Media"], selo: "Design · Fueda Bar",
     resumo: "Como manter a constância visual em uma marca de identidade forte e disruptiva.",
     cor: "#E8452A",
-    fan: ["projetos/fueda/horoscopo/2.jpg","projetos/fueda/mito-verdade/1.jpg","projetos/fueda/halloween/1.jpg"],
+    fan: ["fueda/horoscopo/2.jpg","fueda/mito-verdade/1.jpg","fueda/halloween/1.jpg"],
     badge: "4 carrosséis · 24 lâminas",
     papel: "Design das publicações",
     blocos: [
-      {tipo:"carrossel", titulo:"Horóscopo Fueda 2027", slides: seq("projetos/fueda/horoscopo",5)},
+      {tipo:"carrossel", titulo:"Horóscopo Fueda 2027", slides: seq("fueda/horoscopo",5)},
       {tipo:"textos", itens:[
         {t:"O desafio", p:"O Fueda tem uma identidade ousada, bem-humorada e disruptiva. O desafio era manter a constância visual em pautas muito diferentes (horóscopo, vermutes, mitos e verdades, Halloween) sem diluir uma marca que se reconhece de longe."},
         {t:"A solução", p:"Um sistema visual aplicado a cada série: a mesma paleta de laranja-vermelho, azul-marinho e creme, ilustrações em traço, tipografia grande e o logo sempre no mesmo lugar. Cada formato de conteúdo ganhou uma estrutura própria, e a marca continuou sendo a protagonista."}
       ]},
-      {tipo:"carrossel", titulo:"A personalidade de cada vermute", slides: seq("projetos/fueda/vermute",7)},
+      {tipo:"carrossel", titulo:"A personalidade de cada vermute", slides: seq("fueda/vermute",7)},
       {tipo:"textos", itens:[
         {t:"O resultado", p:"Quatro séries com assuntos diferentes que se leem como Fueda em um segundo de rolagem. O feed ganha ritmo e repertório, e a marca mantém o tom provocador em todos os formatos."}
       ]},
-      {tipo:"carrossel", titulo:"Mito ou verdade?", slides: seq("projetos/fueda/mito-verdade",5)},
-      {tipo:"carrossel", titulo:"Qual bruxa você é no Fueda? (Halloween)", slides: seq("projetos/fueda/halloween",7)}
+      {tipo:"carrossel", titulo:"Mito ou verdade?", slides: seq("fueda/mito-verdade",5)},
+      {tipo:"carrossel", titulo:"Qual bruxa você é no Fueda? (Halloween)", slides: seq("fueda/halloween",7)}
     ]
   },
   {
@@ -568,15 +568,15 @@ const PROJETOS = [
     tags: ["Social Media","Copy"], selo: "B2C · Suzana Freire Eventos",
     resumo: "Calendário editorial, roteiros, copy e edição para quem quer casar e contratar assessoria.",
     cor: "#E9B9C6",
-    fan: ["projetos/suzana/danni/02.jpg","projetos/suzana/danni/04.jpg","projetos/suzana/danni/06.jpg"],
+    fan: ["danni/02.jpg","danni/04.jpg","danni/06.jpg"],
     badge: "Exemplos: Reels + carrossel",
     papel: "Calendário editorial, roteiros, copy de carrosséis e legendas, edição de vídeos e muito mais",
     blocos: [
       {tipo:"lead", p:"Na frente B2C da Suzana Freire Eventos, a comunicação fala com noivas e pessoas em busca de assessoria de eventos. Fui responsável pelo calendário editorial, pelos roteiros, pela copy de carrosséis e legendas e por vários outros conteúdos."},
       {tipo:"aviso", p:"Os conteúdos abaixo são exemplos do que criei para a marca. Não são todos."},
       {tipo:"videos", titulo:"Reels (roteiro e edição)", itens:[2,4,5].map(reel)},
-      {tipo:"carrossel", titulo:"Carrossel: Danni e Walter, a história depois do casamento", slides: seq2("projetos/suzana/danni",15)},
-      {tipo:"imagens", titulo:"Bastidores", itens:["projetos/suzana/bastidores/1.jpg","projetos/suzana/bastidores/2.jpg"]},
+      {tipo:"carrossel", titulo:"Carrossel: Danni e Walter, a história depois do casamento", slides: seq2("danni",15)},
+      {tipo:"imagens", titulo:"Bastidores", itens:["bastidores/1.jpg","bastidores/2.jpg"]},
       {tipo:"textos", itens:[
         {t:"Minha atuação", li:["Calendário editorial de Instagram e outros canais.","Roteiros e edição de Reels que respondem a dúvidas reais das noivas.","Copy de carrosséis e legendas, incluindo storytelling de clientes.","Conteúdos de bastidores e muitas outras entregas."]},
         {t:"O resultado", p:"Conteúdo que mostra, com histórias reais, que a assessoria acompanha o cliente muito além do dia do evento: a história não termina na festa."}
@@ -594,7 +594,7 @@ const PROJETOS = [
         {t:"Contexto", p:"A automação de boas-vindas (4 e-mails) apresentava taxa média de abertura de 17,3% ao longo de várias semanas de dados. Era muito abaixo do potencial da base, já que eram leads recém-captados e ainda “quentes”."},
         {t:"Estratégia", p:"Apliquei três ajustes simultâneos para aumentar a relevância percebida do e-mail já na caixa de entrada, antes mesmo da abertura:", li:["Tag de personalização no assunto (nome do lead).","Pre-header complementando o assunto, em formato de pergunta.","Padronização do From name para reforçar o reconhecimento da marca a cada envio."]}
       ]},
-      {tipo:"print", src:"projetos/zest/boas-vindas-assunto.jpg", legenda:"Execução: assunto personalizado, pre-header em pergunta e remetente padronizado."},
+      {tipo:"print", src:"zest/boas-vindas-assunto.jpg", legenda:"Execução: assunto personalizado, pre-header em pergunta e remetente padronizado."},
       {tipo:"numeros", itens:[{v:"17,3% → 49,8%", l:"taxa média de abertura da automação"}]},
       {tipo:"nota", p:"As mudanças foram aplicadas em conjunto, sem teste isolado. O resultado reflete o efeito combinado das três otimizações, não de uma variável só."},
       {tipo:"textos", itens:[
@@ -616,7 +616,7 @@ const PROJETOS = [
       {tipo:"textos", itens:[
         {t:"Ações", li:["Alinhamento entre o CTA e a expectativa criada no e-mail e o conteúdo real da página de destino.","Remoção de logos de empresas dos e-mails, evitando a impressão de vínculo direto com a empresa citada.","Eliminação de copies com viés de clickbait.","Monitoramento contínuo com Mailivery, para identificar palavras e termos de risco de spam."]}
       ]},
-      {tipo:"print", src:"projetos/zest/spam-postmaster.jpg", legenda:"Porcentagem de e-mails denunciados como spam pelos usuários, no Google Postmaster Tools. As linhas amarela e vermelha marcam 0,1% e 0,3%."},
+      {tipo:"print", src:"zest/spam-postmaster.jpg", legenda:"Porcentagem de e-mails denunciados como spam pelos usuários, no Google Postmaster Tools. As linhas amarela e vermelha marcam 0,1% e 0,3%."},
       {tipo:"numeros", itens:[{v:"~2,3% → 0%", l:"do maior pico de reclamações de spam à taxa após as ações"}]},
       {tipo:"nota", p:"Após a implementação, os picos de reclamação de spam foram a zero. Como as ações foram aplicadas em conjunto, o resultado reflete o efeito combinado da correção, não o de uma ação isolada."},
       {tipo:"textos", itens:[
@@ -629,13 +629,13 @@ const PROJETOS = [
     tags: ["Social Media","Copy","Design"], selo: "B2B · Método SF",
     resumo: "Carrossel e Reels que levam profissionais da dor ao convite.",
     cor: "#C9A24A",
-    fan: ["projetos/metodo-sf/carrossel/1.jpg","projetos/metodo-sf/carrossel/3.jpg","projetos/metodo-sf/carrossel/7.jpg"],
+    fan: ["metodo-sf/carrossel/1.jpg","metodo-sf/carrossel/3.jpg","metodo-sf/carrossel/7.jpg"],
     badge: "Exemplos: carrossel + Reels",
     papel: "Calendário editorial, roteiros, copy de carrosséis e legendas, design e edição de vídeos",
     blocos: [
       {tipo:"lead", p:"O Método SF é a frente B2B da Suzana Freire Eventos: fala com assessores e empresas do mercado de eventos, e o objetivo era levar esse público à Imersão SF (07/10, às 19h). Aqui meu papel foi o mesmo da frente B2C: calendário editorial, roteiros, copy, design e edição."},
       {tipo:"aviso", p:"Os conteúdos abaixo são exemplos do que criei para o Método SF. Não são todos."},
-      {tipo:"carrossel", titulo:"Carrossel: processos bem estruturados → Imersão SF", slides: seq("projetos/metodo-sf/carrossel",7)},
+      {tipo:"carrossel", titulo:"Carrossel: processos bem estruturados → Imersão SF", slides: seq("metodo-sf/carrossel",7)},
       {tipo:"videos", titulo:"Reels (roteiro e edição)", itens:[1,3].map(reel)},
       {tipo:"textos", itens:[
         {t:"A solução", p:"O carrossel tem quatro movimentos: a dor (eventos sem processo), a tese (um casamento perfeito vai além do tecnicamente perfeito), a prova social (depoimento real dos noivos) e o convite, com uma palavra-chave para comentar (#MÉTODOSF). Os Reels reforçam as mesmas ideias em vídeo."},
@@ -829,14 +829,14 @@ Conta pra gente nos comentários o que acharam dessa aula.`}
     tags: ["Design"], selo: "B2B · Método SF",
     resumo: "“Elegância Além da Estética”, organizada em uma linguagem visual única.",
     cor: "#C9C3B4",
-    capa: "projetos/metodo-sf/1.jpg",
+    capa: "metodo-sf/1.jpg",
     papel: "Design da apresentação",
     blocos: [
       {tipo:"textos", itens:[
         {t:"O desafio", p:"Transformar uma palestra inteira, voltada a profissionais e empresas do mercado de eventos, em uma apresentação com linguagem visual consistente do início ao fim."},
         {t:"A solução", p:"Um sistema com fotografia em preto e branco, tipografia grande como âncora de cada tema (“ALÉM”, “PILARES”, “PREMIUM”) e destaques de cor pontuais, repetido ao longo de cerca de 40 telas para o público acompanhar o raciocínio sem se perder."}
       ]},
-      {tipo:"imagens", titulo:"Telas da apresentação", itens: seq("projetos/metodo-sf",4)}
+      {tipo:"imagens", titulo:"Telas da apresentação", itens: seq("metodo-sf",4)}
     ]
   },
   {
@@ -844,14 +844,14 @@ Conta pra gente nos comentários o que acharam dessa aula.`}
     tags: ["Design"], selo: "Identidade visual · Thayná Lima",
     resumo: "Do símbolo às aplicações: uma marca que transmite cuidado e transformação.",
     cor: "#5E7F6E",
-    capa: "projetos/thayna/1.jpg", pos: "28% 50%",
+    capa: "thayna/1.jpg", pos: "28% 50%",
     papel: "Criação da identidade visual",
     blocos: [
       {tipo:"textos", itens:[
         {t:"O desafio", p:"Thayná Lima é uma psicóloga jovem, focada em atendimentos clínicos, guiada por ética, respeito, criatividade e qualidade. O desafio foi traduzir esses valores em uma identidade que transmita confiança, credibilidade, segurança, zelo e cuidado."},
         {t:"A solução", p:"Um símbolo que reúne o Ψ da psicologia, o T da inicial, um coração (zelo) e uma borboleta (transformação). A paleta vem do verde (equilíbrio), do bege (acolhimento) e da terracota (humanização), com uma serifa elegante (Ethereal Thin) e uma sem serifa moderna (Louis George Cafe)."}
       ]},
-      {tipo:"imagens", titulo:"O projeto", itens:[1,2,3,4].map(i=>`wide:projetos/thayna/${i}.jpg`)},
+      {tipo:"imagens", titulo:"O projeto", itens:[1,2,3,4].map(i=>`wide:thayna/${i}.jpg`)},
       {tipo:"resultado", p:"Uma identidade minimalista e elegante, que traduz de forma sensível e profissional o cuidado, a ética e a possibilidade de transformação presentes na atuação de Thayná."}
     ]
   },
@@ -860,13 +860,13 @@ Conta pra gente nos comentários o que acharam dessa aula.`}
     tags: ["Design"], selo: "Design promocional · Show",
     resumo: "Artes em vários formatos, a partir da identidade visual do evento.",
     cor: "#F0A93A",
-    capa: "projetos/irmaos/1.jpg",
+    capa: "irmaos/1.jpg",
     papel: "Design das peças",
     blocos: [
       {tipo:"textos", itens:[
         {t:"O trabalho", p:"Peças promocionais para a turnê Irmãos, criadas a partir da identidade visual do evento. O desafio foi adaptar a mesma comunicação para diferentes formatos de divulgação, como contagem regressiva e enquetes com o público."}
       ]},
-      {tipo:"imagens", titulo:"As peças", itens:["wide:projetos/irmaos/1.jpg","projetos/irmaos/2.jpg","projetos/irmaos/3.jpg"]}
+      {tipo:"imagens", titulo:"As peças", itens:["wide:irmaos/1.jpg","irmaos/2.jpg","irmaos/3.jpg"]}
     ]
   }
 ];
